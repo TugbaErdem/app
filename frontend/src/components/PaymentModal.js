@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { X, CreditCard } from "lucide-react";
+import { useTranslation } from "react-i18next";
 import { api } from "@/App";
 import { toast } from "sonner";
 

@@ -91,7 +91,7 @@ export default function PhotoGallery({ user, onLogout }) {
           {/* Search Bar */}
           <div className="mb-12">
             <h1 className="text-4xl sm:text-5xl font-bold text-ocean-700 mb-8 text-center" data-testid="gallery-title">
-              Discover Amazing Photos
+              {t('gallery.title')}
             </h1>
             <div className="max-w-2xl mx-auto">
               <div className="flex gap-2">
@@ -99,7 +99,7 @@ export default function PhotoGallery({ user, onLogout }) {
                   <Search className="absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400" />
                   <input
                     type="text"
-                    placeholder="Search by title, tags, or description..."
+                    placeholder={t('gallery.searchPlaceholder')}
                     className="w-full pl-12 pr-4 py-4 rounded-full border-2 border-ocean-200 focus:border-ocean-500 outline-none transition"
                     value={search}
                     onChange={(e) => setSearch(e.target.value)}
@@ -112,7 +112,7 @@ export default function PhotoGallery({ user, onLogout }) {
                   onClick={handleSearch}
                   data-testid="search-btn"
                 >
-                  Search
+                  {t('buttons.search')}
                 </button>
               </div>
             </div>

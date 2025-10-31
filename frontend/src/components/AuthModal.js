@@ -5,6 +5,7 @@ import { api } from "@/App";
 import { toast } from "sonner";
 
 export default function AuthModal({ mode, role, onClose, setUser }) {
+  const { t } = useTranslation();
   const [isLogin, setIsLogin] = useState(mode === 'login');
   const [userRole, setUserRole] = useState(role);
   const [formData, setFormData] = useState({

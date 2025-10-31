@@ -77,16 +77,16 @@ export default function Landing({ setUser }) {
       <section className="py-20 px-6 bg-white/50">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-center text-ocean-700 mb-16">
-            Why Choose PhotoBazaar?
+            {t('landing.features.title')}
           </h2>
           <div className="grid md:grid-cols-3 gap-8">
             <div className="p-8 rounded-3xl bg-white shadow-lg hover-lift" data-testid="feature-ai-tagging">
               <div className="w-16 h-16 bg-gradient-to-br from-peach-100 to-peach-200 rounded-2xl flex items-center justify-center mb-6">
                 <Sparkles className="w-8 h-8 text-peach-600" />
               </div>
-              <h3 className="text-2xl font-bold text-ocean-700 mb-4">AI-Powered Tagging</h3>
+              <h3 className="text-2xl font-bold text-ocean-700 mb-4">{t('landing.features.aiTagging.title')}</h3>
               <p className="text-gray-600">
-                Every photo is automatically tagged using advanced AI, making discovery effortless and search incredibly smart.
+                {t('landing.features.aiTagging.description')}
               </p>
             </div>
 
@@ -94,9 +94,9 @@ export default function Landing({ setUser }) {
               <div className="w-16 h-16 bg-gradient-to-br from-ocean-100 to-ocean-200 rounded-2xl flex items-center justify-center mb-6">
                 <ShoppingBag className="w-8 h-8 text-ocean-600" />
               </div>
-              <h3 className="text-2xl font-bold text-ocean-700 mb-4">Secure Payments</h3>
+              <h3 className="text-2xl font-bold text-ocean-700 mb-4">{t('landing.features.securePayment.title')}</h3>
               <p className="text-gray-600">
-                Buy and sell with confidence using iyzico payment gateway with full Turkish Lira support.
+                {t('landing.features.securePayment.description')}
               </p>
             </div>
 
@@ -104,9 +104,9 @@ export default function Landing({ setUser }) {
               <div className="w-16 h-16 bg-gradient-to-br from-peach-100 to-ocean-100 rounded-2xl flex items-center justify-center mb-6">
                 <TrendingUp className="w-8 h-8 text-ocean-600" />
               </div>
-              <h3 className="text-2xl font-bold text-ocean-700 mb-4">Protected Content</h3>
+              <h3 className="text-2xl font-bold text-ocean-700 mb-4">{t('landing.features.watermark.title')}</h3>
               <p className="text-gray-600">
-                All preview photos are watermarked. Buyers get original high-quality files after purchase.
+                {t('landing.features.watermark.description')}
               </p>
             </div>
           </div>

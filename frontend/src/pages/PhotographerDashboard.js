@@ -10,6 +10,7 @@ import Logo from "@/components/Logo";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 
 export default function PhotographerDashboard({ user, onLogout }) {
+  const { t } = useTranslation();
   const [photos, setPhotos] = useState([]);
   const [sales, setSales] = useState([]);
   const [loading, setLoading] = useState(true);

@@ -216,6 +216,39 @@ async def generate_ai_tags(image_data: bytes, title: str, description: str) -> L
         # Return basic tags as fallback
         return ["photography", "art", "image"]
 
+async def send_photo_email(buyer_email: str, buyer_name: str, photo_title: str, photo_base64: str):
+    """Send purchased photo to buyer's email"""
+    try:
+        # For demo purposes, we'll just log the action
+        # In production, you would integrate with a real email service like SendGrid, AWS SES, etc.
+        logger.info(f"Email would be sent to {buyer_email} with photo: {photo_title}")
+        
+        # Mock email sending - in production replace with actual email service
+        # Example with SMTP (requires configuration):
+        # msg = MIMEMultipart()
+        # msg['From'] = "noreply@photobazaar.com"
+        # msg['To'] = buyer_email
+        # msg['Subject'] = f"Your Purchased Photo: {photo_title}"
+        # 
+        # body = f"Dear {buyer_name},\n\nThank you for your purchase! Your photo '{photo_title}' is attached.\n\nBest regards,\nPhotoB azaar Team"
+        # msg.attach(MIMEText(body, 'plain'))
+        # 
+        # # Attach image
+        # image_data = base64.b64decode(photo_base64)
+        # image = MIMEImage(image_data, name=f"{photo_title}.jpg")
+        # msg.attach(image)
+        # 
+        # # Send email
+        # with smtplib.SMTP('smtp.gmail.com', 587) as server:
+        #     server.starttls()
+        #     server.login("your-email@gmail.com", "your-password")
+        #     server.send_message(msg)
+        
+        return True
+    except Exception as e:
+        logger.error(f"Email sending error: {e}")
+        return False
+
 # ============ Authentication Routes ============
 
 @api_router.post("/auth/register")

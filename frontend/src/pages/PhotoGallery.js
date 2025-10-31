@@ -9,6 +9,7 @@ import Logo from "@/components/Logo";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 
 export default function PhotoGallery({ user, onLogout }) {
+  const { t } = useTranslation();
   const [photos, setPhotos] = useState([]);
   const [loading, setLoading] = useState(true);
   const [search, setSearch] = useState("");

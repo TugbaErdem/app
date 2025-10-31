@@ -1,0 +1,137 @@
+{
+  "app": {
+    "name": "PhotoBazaar",
+    "tagline": "Muhteşem Fotoğraflar İçin Pazaryeriniz",
+    "description": "Nefes kesici fotoğrafları keşfedin, satın alın ve satın. Akıllı arama ve etiketleme için yapay zeka teknolojisi ile desteklenmektedir."
+  },
+  "nav": {
+    "signIn": "Giriş Yap",
+    "logout": "Çıkış Yap",
+    "dashboard": "Kontrol Paneli",
+    "gallery": "Galeri"
+  },
+  "buttons": {
+    "startBuying": "Satın Almaya Başla",
+    "startSelling": "Satmaya Başla",
+    "getStarted": "Hemen Başla",
+    "search": "Ara",
+    "buyNow": "Şimdi Satın Al",
+    "uploadPhoto": "Fotoğraf Yükle",
+    "delete": "Sil",
+    "download": "Orijinali İndir",
+    "browseGallery": "Galeriyi Gözat"
+  },
+  "landing": {
+    "hero": {
+      "title1": "Muhteşem Fotoğraflar İçin",
+      "title2": "Pazaryeriniz"
+    },
+    "features": {
+      "title": "Neden PhotoBazaar?",
+      "aiTagging": {
+        "title": "Yapay Zeka Destekli Etiketleme",
+        "description": "Her fotoğraf gelişmiş yapay zeka kullanılarak otomatik olarak etiketlenir, keşfi zahmetsiz ve aramayı inanılmaz derecede akıllı hale getirir."
+      },
+      "securePayment": {
+        "title": "Güvenli Ödemeler",
+        "description": "Tam Türk Lirası desteği ile iyzico ödeme ağ geçidini kullanarak güvenle alın ve satın."
+      },
+      "watermark": {
+        "title": "Korumalı İçerik",
+        "description": "Tüm önizleme fotoğrafları filigranlanmıştır. Alıcılar satın alma sonrasında orijinal yüksek kaliteli dosyaları alır."
+      }
+    },
+    "cta": {
+      "title": "Yolculuğunuza Başlamaya Hazır mısınız?",
+      "description": "Canlı pazarımızda binlerce fotoğrafçı ve alıcıya katılın"
+    },
+    "footer": "© 2025 PhotoBazaar. Tüm hakları saklıdır."
+  },
+  "auth": {
+    "welcomeBack": "Tekrar Hoş Geldiniz",
+    "createAccount": "Hesap Oluştur",
+    "iAmA": "Ben bir",
+    "buyer": "Alıcı",
+    "photographer": "Fotoğrafçı",
+    "name": "İsim",
+    "email": "E-posta",
+    "password": "Şifre",
+    "signIn": "Giriş Yap",
+    "createAccountBtn": "Hesap Oluştur",
+    "pleaseWait": "Lütfen bekleyin...",
+    "noAccount": "Hesabınız yok mu? Kaydolun",
+    "hasAccount": "Zaten hesabınız var mı? Giriş yapın",
+    "accountCreated": "Hesap başarıyla oluşturuldu!",
+    "welcomeBackMsg": "Tekrar hoş geldiniz!"
+  },
+  "gallery": {
+    "title": "Muhteşem Fotoğrafları Keşfedin",
+    "searchPlaceholder": "Başlık, etiket veya açıklamaya göre ara...",
+    "noPhotos": "Fotoğraf bulunamadı",
+    "by": "tarafından",
+    "price": "Fiyat"
+  },
+  "dashboard": {
+    "buyer": {
+      "welcome": "Tekrar hoş geldiniz, {{name}}!",
+      "subtitle": "Fotoğraf koleksiyonunuzu yönetin",
+      "totalPurchases": "Toplam Alım",
+      "availableDownloads": "Mevcut İndirmeler",
+      "totalSpent": "Toplam Harcama",
+      "yourPhotos": "Satın Aldığınız Fotoğraflar",
+      "noPurchases": "Henüz hiç fotoğraf satın almadınız",
+      "purchasedOn": "Satın alındı"
+    },
+    "photographer": {
+      "title": "Fotoğrafçı Stüdyosu",
+      "welcome": "Tekrar hoş geldiniz, {{name}}!",
+      "totalPhotos": "Toplam Fotoğraf",
+      "totalSales": "Toplam Satış",
+      "totalRevenue": "Toplam Gelir",
+      "myPhotos": "Fotoğraflarım",
+      "noPhotos": "Henüz hiç fotoğraf yüklemediniz",
+      "uploadFirst": "İlk Fotoğrafınızı Yükleyin",
+      "tags": "etiket"
+    }
+  },
+  "upload": {
+    "title": "Fotoğraf Yükle",
+    "aiTagging": "Yapay zeka fotoğrafınız için otomatik olarak etiketler oluşturacak",
+    "photo": "Fotoğraf",
+    "clickUpload": "Yüklemek için tıklayın veya sürükleyip bırakın",
+    "fileInfo": "PNG, JPG 10MB'a kadar",
+    "title2": "Başlık",
+    "description": "Açıklama",
+    "price": "Fiyat",
+    "uploadBtn": "Fotoğraf Yükle",
+    "uploading": "Yükleniyor ve Yapay Zeka Etiketleri Oluşturuluyor...",
+    "success": "Fotoğraf başarıyla yüklendi!"
+  },
+  "payment": {
+    "title": "Satın Alma İşlemini Tamamla",
+    "purchasing": "Satın alınıyor:",
+    "totalAmount": "Toplam Tutar",
+    "cardholderName": "Kart Sahibinin Adı",
+    "cardNumber": "Kart Numarası",
+    "month": "Ay",
+    "year": "Yıl",
+    "cvc": "CVC",
+    "securePayment": "Ödeme iyzico aracılığıyla güvenli bir şekilde işlenir (Türkiye)",
+    "pay": "Öde",
+    "processing": "İşleniyor...",
+    "success": "Fotoğraf başarıyla satın alındı!"
+  },
+  "messages": {
+    "authFailed": "Kimlik doğrulama başarısız oldu",
+    "loadPhotosFailed": "Fotoğraflar yüklenemedi",
+    "searchFailed": "Arama başarısız oldu",
+    "uploadFailed": "Yükleme başarısız oldu",
+    "selectPhoto": "Lütfen bir fotoğraf seçin",
+    "deleteFailed": "Fotoğraf silinemedi",
+    "deleteSuccess": "Fotoğraf başarıyla silindi",
+    "deleteConfirm": "Bu fotoğrafı silmek istediğinizden emin misiniz?",
+    "paymentFailed": "Ödeme başarısız oldu",
+    "downloadSuccess": "Fotoğraf indirildi!",
+    "loadDataFailed": "Veri yüklenemedi"
+  }
+}

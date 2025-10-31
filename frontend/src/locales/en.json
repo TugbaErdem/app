@@ -1,0 +1,137 @@
+{
+  "app": {
+    "name": "PhotoBazaar",
+    "tagline": "Your Marketplace for Stunning Photography",
+    "description": "Discover, purchase, and sell breathtaking photos. Powered by AI technology for smart search and tagging."
+  },
+  "nav": {
+    "signIn": "Sign In",
+    "logout": "Logout",
+    "dashboard": "Dashboard",
+    "gallery": "Gallery"
+  },
+  "buttons": {
+    "startBuying": "Start Buying",
+    "startSelling": "Start Selling",
+    "getStarted": "Get Started Now",
+    "search": "Search",
+    "buyNow": "Buy Now",
+    "uploadPhoto": "Upload Photo",
+    "delete": "Delete",
+    "download": "Download Original",
+    "browseGallery": "Browse Gallery"
+  },
+  "landing": {
+    "hero": {
+      "title1": "Your Marketplace for",
+      "title2": "Stunning Photography"
+    },
+    "features": {
+      "title": "Why Choose PhotoBazaar?",
+      "aiTagging": {
+        "title": "AI-Powered Tagging",
+        "description": "Every photo is automatically tagged using advanced AI, making discovery effortless and search incredibly smart."
+      },
+      "securePayment": {
+        "title": "Secure Payments",
+        "description": "Buy and sell with confidence using iyzico payment gateway with full Turkish Lira support."
+      },
+      "watermark": {
+        "title": "Protected Content",
+        "description": "All preview photos are watermarked. Buyers get original high-quality files after purchase."
+      }
+    },
+    "cta": {
+      "title": "Ready to Start Your Journey?",
+      "description": "Join thousands of photographers and buyers in our vibrant marketplace"
+    },
+    "footer": "© 2025 PhotoBazaar. All rights reserved."
+  },
+  "auth": {
+    "welcomeBack": "Welcome Back",
+    "createAccount": "Create Account",
+    "iAmA": "I am a",
+    "buyer": "Buyer",
+    "photographer": "Photographer",
+    "name": "Name",
+    "email": "Email",
+    "password": "Password",
+    "signIn": "Sign In",
+    "createAccountBtn": "Create Account",
+    "pleaseWait": "Please wait...",
+    "noAccount": "Don't have an account? Sign up",
+    "hasAccount": "Already have an account? Sign in",
+    "accountCreated": "Account created successfully!",
+    "welcomeBackMsg": "Welcome back!"
+  },
+  "gallery": {
+    "title": "Discover Amazing Photos",
+    "searchPlaceholder": "Search by title, tags, or description...",
+    "noPhotos": "No photos found",
+    "by": "by",
+    "price": "Price"
+  },
+  "dashboard": {
+    "buyer": {
+      "welcome": "Welcome back, {{name}}!",
+      "subtitle": "Manage your photo collection",
+      "totalPurchases": "Total Purchases",
+      "availableDownloads": "Available Downloads",
+      "totalSpent": "Total Spent",
+      "yourPhotos": "Your Purchased Photos",
+      "noPurchases": "You haven't purchased any photos yet",
+      "purchasedOn": "Purchased on"
+    },
+    "photographer": {
+      "title": "Photographer Studio",
+      "welcome": "Welcome back, {{name}}!",
+      "totalPhotos": "Total Photos",
+      "totalSales": "Total Sales",
+      "totalRevenue": "Total Revenue",
+      "myPhotos": "My Photos",
+      "noPhotos": "You haven't uploaded any photos yet",
+      "uploadFirst": "Upload Your First Photo",
+      "tags": "tags"
+    }
+  },
+  "upload": {
+    "title": "Upload Photo",
+    "aiTagging": "AI will automatically generate tags for your photo",
+    "photo": "Photo",
+    "clickUpload": "Click to upload or drag and drop",
+    "fileInfo": "PNG, JPG up to 10MB",
+    "title2": "Title",
+    "description": "Description",
+    "price": "Price",
+    "uploadBtn": "Upload Photo",
+    "uploading": "Uploading & Generating AI Tags...",
+    "success": "Photo uploaded successfully!"
+  },
+  "payment": {
+    "title": "Complete Purchase",
+    "purchasing": "Purchasing:",
+    "totalAmount": "Total Amount",
+    "cardholderName": "Cardholder Name",
+    "cardNumber": "Card Number",
+    "month": "Month",
+    "year": "Year",
+    "cvc": "CVC",
+    "securePayment": "Payment processed securely via iyzico (Turkey)",
+    "pay": "Pay",
+    "processing": "Processing...",
+    "success": "Photo purchased successfully!"
+  },
+  "messages": {
+    "authFailed": "Authentication failed",
+    "loadPhotosFailed": "Failed to load photos",
+    "searchFailed": "Search failed",
+    "uploadFailed": "Upload failed",
+    "selectPhoto": "Please select a photo",
+    "deleteFailed": "Failed to delete photo",
+    "deleteSuccess": "Photo deleted successfully",
+    "deleteConfirm": "Are you sure you want to delete this photo?",
+    "paymentFailed": "Payment failed",
+    "downloadSuccess": "Photo downloaded!",
+    "loadDataFailed": "Failed to load data"
+  }
+}

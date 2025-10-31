@@ -23,15 +23,18 @@ export default function Landing({ setUser }) {
         <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
           <div className="flex items-center gap-2" data-testid="logo">
             <Camera className="w-8 h-8 text-ocean-500" />
-            <span className="text-2xl font-bold text-ocean-700">PhotoBazaar</span>
+            <span className="text-2xl font-bold text-ocean-700">{t('app.name')}</span>
           </div>
-          <button 
-            className="btn-primary"
-            onClick={() => openAuth('login', 'buyer')}
-            data-testid="login-btn"
-          >
-            Sign In
-          </button>
+          <div className="flex items-center gap-3">
+            <LanguageSwitcher />
+            <button 
+              className="btn-primary"
+              onClick={() => openAuth('login', 'buyer')}
+              data-testid="login-btn"
+            >
+              {t('nav.signIn')}
+            </button>
+          </div>
         </div>
       </header>
 

@@ -48,6 +48,15 @@ export default function PhotographerDashboard({ user, onLogout }) {
     }
   };
 
+  const openEditModal = (photo) => {
+    setSelectedPhoto(photo);
+    setShowEdit(true);
+  };
+
+  const getCurrencySymbol = (currency) => {
+    return currency === 'USD' ? '$' : '₺';
+  };
+
   const totalRevenue = sales.reduce((sum, sale) => sum + sale.price, 0);
 
   return (

@@ -157,7 +157,7 @@ export default function PaymentModal({ photo, onClose, onSuccess }) {
             disabled={loading}
             data-testid="payment-submit-btn"
           >
-            {loading ? 'Processing...' : `Pay ₺${photo.price}`}
+            {loading ? 'Processing...' : `Pay ${getCurrencySymbol(photo.currency || 'TRY')}${photo.price}`}
           </button>
         </form>
       </div>

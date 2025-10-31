@@ -2,7 +2,8 @@
   "app": {
     "name": "PhotoBazaar",
     "tagline": "Your Marketplace for Stunning Photography",
-    "description": "Discover, purchase, and sell breathtaking photos. Powered by AI technology for smart search and tagging."
+    "description": "Discover, purchase, and sell breathtaking photos. Powered by AI technology for smart search and tagging.",
+    "foreword": "Hey traveler, beautiful person on the road!\n\nDon't forget to photograph every sight, every detail that catches your eye and touches your heart. Because what you might consider an ordinary shot could be inspiration for someone else. Upload it to your own page, share your story, and let the beauty reach its recipient through you.\n\nRemember, the road rewards not only those who walk, but also those who see."
   },
   "nav": {
     "signIn": "Sign In",

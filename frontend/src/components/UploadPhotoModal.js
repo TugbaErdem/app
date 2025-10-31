@@ -78,11 +78,11 @@ export default function UploadPhotoModal({ onClose, onSuccess }) {
         </button>
 
         <h2 className="text-3xl font-bold text-ocean-700 mb-2" data-testid="upload-modal-title">
-          Upload Photo
+          {t('upload.title')}
         </h2>
         <p className="text-gray-600 mb-6 flex items-center gap-2">
           <Sparkles className="w-4 h-4 text-peach-500" />
-          AI will automatically generate tags for your photo
+          {t('upload.aiTagging')}
         </p>
 
         <form onSubmit={handleSubmit} className="space-y-6">

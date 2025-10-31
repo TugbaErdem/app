@@ -388,6 +388,35 @@ async def delete_photo(photo_id: str, user: dict = Depends(get_current_user)):
     await db.photos.delete_one({'id': photo_id})
     return {'message': 'Photo deleted successfully'}
 
+@api_router.put("/photos/{photo_id}")
+async def update_photo(
+    photo_id: str,
+    update_data: PhotoUpdate,
+    user: dict = Depends(get_current_user)
+):
+    photo = await db.photos.find_one({'id': photo_id}, {'_id': 0})
+    if not photo:
+        raise HTTPException(status_code=404, detail="Photo not found")
+    
+    if photo['photographer_id'] != user['id']:
+        raise HTTPException(status_code=403, detail="Not authorized")
+    
+    # Build update dict with only provided fields
+    update_dict = {}
+    if update_data.title is not None:
+        update_dict['title'] = update_data.title
+    if update_data.description is not None:
+        update_dict['description'] = update_data.description
+    if update_data.price is not None:
+        update_dict['price'] = update_data.price
+    if update_data.currency is not None:
+        update_dict['currency'] = update_data.currency
+    
+    if update_dict:
+        await db.photos.update_one({'id': photo_id}, {'$set': update_dict})
+    
+    return {'message': 'Photo updated successfully'}
+
 # ============ Album Routes ============
 
 @api_router.post("/albums")

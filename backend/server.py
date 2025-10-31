@@ -74,11 +74,18 @@ class Photo(BaseModel):
     title: str
     description: str
     price: float
+    currency: str = "TRY"  # TRY or USD
     tags: List[str] = []
     watermark_image: str  # base64
     original_image: str  # base64
     album_id: Optional[str] = None
     created_at: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
+
+class PhotoUpdate(BaseModel):
+    title: Optional[str] = None
+    description: Optional[str] = None
+    price: Optional[float] = None
+    currency: Optional[str] = None
 
 class PhotoUpload(BaseModel):
     title: str

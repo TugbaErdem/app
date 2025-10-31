@@ -52,6 +52,35 @@ export default function Landing({ setUser }) {
             <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto mb-12">
               {t('app.description')}
             </p>
+
+            {/* Poetic Foreword */}
+            <div className="max-w-4xl mx-auto mb-12 relative">
+              <div className="bg-gradient-to-br from-peach-50/80 via-white/90 to-ocean-50/80 backdrop-blur-sm rounded-3xl p-8 sm:p-12 shadow-xl border border-white/50">
+                <div className="absolute -top-6 left-1/2 transform -translate-x-1/2">
+                  <div className="bg-gradient-to-r from-ocean-500 to-peach-500 rounded-full p-4 shadow-lg">
+                    <Camera className="w-8 h-8 text-white" />
+                  </div>
+                </div>
+                <div className="mt-4 text-left sm:text-center space-y-4">
+                  {t('app.foreword').split('\n\n').map((paragraph, idx) => (
+                    <p 
+                      key={idx} 
+                      className="text-base sm:text-lg leading-relaxed text-gray-700 font-medium"
+                      style={{ 
+                        fontFamily: "'Inter', sans-serif",
+                        lineHeight: '1.8'
+                      }}
+                    >
+                      {paragraph}
+                    </p>
+                  ))}
+                </div>
+                <div className="mt-6 flex justify-center">
+                  <div className="h-1 w-24 bg-gradient-to-r from-ocean-500 to-peach-500 rounded-full"></div>
+                </div>
+              </div>
+            </div>
+
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button 
                 className="btn-secondary text-lg px-8 py-4"

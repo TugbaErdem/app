@@ -10,6 +10,7 @@ export default function UploadPhotoModal({ onClose, onSuccess }) {
     title: '',
     description: '',
     price: '',
+    currency: 'TRY',
   });
   const [loading, setLoading] = useState(false);
 

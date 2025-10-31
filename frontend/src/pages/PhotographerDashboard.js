@@ -13,6 +13,8 @@ export default function PhotographerDashboard({ user, onLogout }) {
   const [sales, setSales] = useState([]);
   const [loading, setLoading] = useState(true);
   const [showUpload, setShowUpload] = useState(false);
+  const [showEdit, setShowEdit] = useState(false);
+  const [selectedPhoto, setSelectedPhoto] = useState(null);
   const navigate = useNavigate();
 
   useEffect(() => {

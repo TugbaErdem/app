@@ -32,21 +32,21 @@ export default function PhotographerDashboard({ user, onLogout }) {
       setPhotos(photosRes.data);
       setSales(salesRes.data);
     } catch (error) {
-      toast.error('Failed to load data');
+      toast.error(t('messages.loadDataFailed'));
     } finally {
       setLoading(false);
     }
   };
 
   const deletePhoto = async (photoId) => {
-    if (!window.confirm('Are you sure you want to delete this photo?')) return;
+    if (!window.confirm(t('messages.deleteConfirm'))) return;
     
     try {
       await api.delete(`/photos/${photoId}`);
-      toast.success('Photo deleted successfully');
+      toast.success(t('messages.deleteSuccess'));
       loadData();
     } catch (error) {
-      toast.error('Failed to delete photo');
+      toast.error(t('messages.deleteFailed'));
     }
   };
 

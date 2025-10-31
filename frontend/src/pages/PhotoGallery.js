@@ -196,7 +196,7 @@ export default function PhotoGallery({ user, onLogout }) {
               </div>
               <div className="flex items-center justify-between border-t pt-6">
                 <div>
-                  <p className="text-sm text-gray-500">Price</p>
+                  <p className="text-sm text-gray-500">{t('gallery.price')}</p>
                   <p className="text-4xl font-bold text-peach-600" data-testid="modal-photo-price">
                     {getCurrencySymbol(selectedPhoto.currency || 'TRY')}{selectedPhoto.price}
                   </p>
@@ -207,7 +207,7 @@ export default function PhotoGallery({ user, onLogout }) {
                     onClick={handleBuyPhoto}
                     data-testid="buy-photo-btn"
                   >
-                    Buy Now
+                    {t('buttons.buyNow')}
                   </button>
                 )}
               </div>

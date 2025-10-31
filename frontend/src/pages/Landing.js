@@ -22,8 +22,8 @@ export default function Landing({ setUser }) {
       {/* Header */}
       <header className="fixed top-0 w-full z-50 glass-effect">
         <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-          <div className="flex items-center gap-2" data-testid="logo">
-            <Camera className="w-8 h-8 text-ocean-500" />
+          <div className="flex items-center gap-3" data-testid="logo">
+            <Logo className="w-10 h-10" />
             <span className="text-2xl font-bold text-ocean-700">{t('app.name')}</span>
           </div>
           <div className="flex items-center gap-3">

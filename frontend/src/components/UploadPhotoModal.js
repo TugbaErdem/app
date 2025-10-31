@@ -134,7 +134,7 @@ export default function UploadPhotoModal({ onClose, onSuccess }) {
 
           <div>
             <label className="block text-sm font-medium text-gray-700 mb-2">
-              {t('upload.title2')}
+              {t('upload.title2')} <span className="text-red-500">*</span>
             </label>
             <input
               type="text"
@@ -142,13 +142,14 @@ export default function UploadPhotoModal({ onClose, onSuccess }) {
               value={formData.title}
               onChange={(e) => setFormData({ ...formData, title: e.target.value })}
               required
+              placeholder="Enter photo title"
               data-testid="title-input"
             />
           </div>
 
           <div>
             <label className="block text-sm font-medium text-gray-700 mb-2">
-              {t('upload.description')}
+              {t('upload.description')} <span className="text-red-500">*</span>
             </label>
             <textarea
               className="w-full px-4 py-3 rounded-xl border-2 border-gray-200 focus:border-ocean-500 outline-none transition"
@@ -156,6 +157,7 @@ export default function UploadPhotoModal({ onClose, onSuccess }) {
               value={formData.description}
               onChange={(e) => setFormData({ ...formData, description: e.target.value })}
               required
+              placeholder="Describe your photo"
               data-testid="description-input"
             />
           </div>
@@ -163,23 +165,24 @@ export default function UploadPhotoModal({ onClose, onSuccess }) {
           <div className="grid grid-cols-2 gap-4">
             <div>
               <label className="block text-sm font-medium text-gray-700 mb-2">
-                {t('upload.price')}
+                {t('upload.price')} <span className="text-red-500">*</span>
               </label>
               <input
                 type="number"
                 step="0.01"
-                min="0"
+                min="0.01"
                 className="w-full px-4 py-3 rounded-xl border-2 border-gray-200 focus:border-ocean-500 outline-none transition"
                 value={formData.price}
                 onChange={(e) => setFormData({ ...formData, price: e.target.value })}
                 required
+                placeholder="0.00"
                 data-testid="price-input"
               />
             </div>
 
             <div>
               <label className="block text-sm font-medium text-gray-700 mb-2">
-                {t('upload.currency')}
+                {t('upload.currency')} <span className="text-red-500">*</span>
               </label>
               <select
                 className="w-full px-4 py-3 rounded-xl border-2 border-gray-200 focus:border-ocean-500 outline-none transition"

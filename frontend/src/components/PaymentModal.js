@@ -13,6 +13,10 @@ export default function PaymentModal({ photo, onClose, onSuccess }) {
   });
   const [loading, setLoading] = useState(false);
 
+  const getCurrencySymbol = (currency) => {
+    return currency === 'USD' ? '$' : '₺';
+  };
+
   const handleSubmit = async (e) => {
     e.preventDefault();
     setLoading(true);

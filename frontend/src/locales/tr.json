@@ -131,12 +131,15 @@
     "loadPhotosFailed": "Fotoğraflar yüklenemedi",
     "searchFailed": "Arama başarısız oldu",
     "uploadFailed": "Yükleme başarısız oldu",
+    "updateSuccess": "Fotoğraf başarıyla güncellendi!",
+    "updateFailed": "Güncelleme başarısız oldu",
     "selectPhoto": "Lütfen bir fotoğraf seçin",
     "deleteFailed": "Fotoğraf silinemedi",
     "deleteSuccess": "Fotoğraf başarıyla silindi",
     "deleteConfirm": "Bu fotoğrafı silmek istediğinizden emin misiniz?",
     "paymentFailed": "Ödeme başarısız oldu",
     "downloadSuccess": "Fotoğraf indirildi!",
-    "loadDataFailed": "Veri yüklenemedi"
+    "loadDataFailed": "Veri yüklenemedi",
+    "emailSent": "Fotoğraf e-postanıza gönderildi!"
   }
 }

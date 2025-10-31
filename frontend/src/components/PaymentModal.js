@@ -5,6 +5,7 @@ import { api } from "@/App";
 import { toast } from "sonner";
 
 export default function PaymentModal({ photo, onClose, onSuccess }) {
+  const { t } = useTranslation();
   const [formData, setFormData] = useState({
     card_holder_name: '',
     card_number: '',
@@ -23,14 +24,15 @@ export default function PaymentModal({ photo, onClose, onSuccess }) {
     setLoading(true);
 
     try {
-      await api.post('/payment/process', {
+      const response = await api.post('/payment/process', {
         photo_id: photo.id,
         ...formData
       });
 
+      toast.success(response.data.message || t('messages.emailSent'));
       onSuccess();
     } catch (error) {
-      toast.error(error.response?.data?.detail || 'Payment failed');
+      toast.error(error.response?.data?.detail || t('messages.paymentFailed'));
     } finally {
       setLoading(false);
     }

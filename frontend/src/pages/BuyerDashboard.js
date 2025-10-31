@@ -22,7 +22,7 @@ export default function BuyerDashboard({ user, onLogout }) {
       const res = await api.get('/purchases');
       setPurchases(res.data);
     } catch (error) {
-      toast.error('Failed to load purchases');
+      toast.error(t('messages.loadDataFailed'));
     } finally {
       setLoading(false);
     }
@@ -33,7 +33,7 @@ export default function BuyerDashboard({ user, onLogout }) {
     link.href = `data:image/jpeg;base64,${photo.original_image}`;
     link.download = `${photo.title}.jpg`;
     link.click();
-    toast.success('Photo downloaded!');
+    toast.success(t('messages.downloadSuccess'));
   };
 
   return (

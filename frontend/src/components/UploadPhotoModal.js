@@ -35,8 +35,18 @@ export default function UploadPhotoModal({ onClose, onSuccess }) {
       return;
     }
 
+    if (!formData.title || formData.title.trim() === '') {
+      toast.error('Please enter a title');
+      return;
+    }
+
+    if (!formData.description || formData.description.trim() === '') {
+      toast.error('Please enter a description');
+      return;
+    }
+
     if (!formData.price || parseFloat(formData.price) <= 0) {
-      toast.error('Please enter a valid price');
+      toast.error('Please enter a valid price greater than 0');
       return;
     }
 
@@ -45,8 +55,8 @@ export default function UploadPhotoModal({ onClose, onSuccess }) {
     try {
       const formDataToSend = new FormData();
       formDataToSend.append('file', file);
-      formDataToSend.append('title', formData.title);
-      formDataToSend.append('description', formData.description);
+      formDataToSend.append('title', formData.title.trim());
+      formDataToSend.append('description', formData.description.trim());
       formDataToSend.append('price', parseFloat(formData.price));
       formDataToSend.append('currency', formData.currency);
 

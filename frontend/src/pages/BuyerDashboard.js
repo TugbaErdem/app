@@ -3,6 +3,8 @@ import { Camera, LogOut, ShoppingBag, Download } from "lucide-react";
 import { api } from "@/App";
 import { toast } from "sonner";
 import { useNavigate } from "react-router-dom";
+import Logo from "@/components/Logo";
+import LanguageSwitcher from "@/components/LanguageSwitcher";
 
 export default function BuyerDashboard({ user, onLogout }) {
   const [purchases, setPurchases] = useState([]);

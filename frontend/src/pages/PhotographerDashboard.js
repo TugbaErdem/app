@@ -229,6 +229,21 @@ export default function PhotographerDashboard({ user, onLogout }) {
           }}
         />
       )}
+
+      {showEdit && selectedPhoto && (
+        <EditPhotoModal 
+          photo={selectedPhoto}
+          onClose={() => {
+            setShowEdit(false);
+            setSelectedPhoto(null);
+          }}
+          onSuccess={() => {
+            setShowEdit(false);
+            setSelectedPhoto(null);
+            loadData();
+          }}
+        />
+      )}
     </div>
   );
 }

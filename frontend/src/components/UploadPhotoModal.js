@@ -89,7 +89,7 @@ export default function UploadPhotoModal({ onClose, onSuccess }) {
           {/* File Upload */}
           <div>
             <label className="block text-sm font-medium text-gray-700 mb-2">
-              Photo
+              {t('upload.photo')}
             </label>
             {preview ? (
               <div className="relative">
@@ -109,8 +109,8 @@ export default function UploadPhotoModal({ onClose, onSuccess }) {
             ) : (
               <label className="border-2 border-dashed border-gray-300 rounded-xl p-12 flex flex-col items-center justify-center cursor-pointer hover:border-ocean-500 transition" data-testid="file-upload-area">
                 <Upload className="w-12 h-12 text-gray-400 mb-4" />
-                <p className="text-gray-600 mb-2">Click to upload or drag and drop</p>
-                <p className="text-sm text-gray-400">PNG, JPG up to 10MB</p>
+                <p className="text-gray-600 mb-2">{t('upload.clickUpload')}</p>
+                <p className="text-sm text-gray-400">{t('upload.fileInfo')}</p>
                 <input
                   type="file"
                   className="hidden"
@@ -124,7 +124,7 @@ export default function UploadPhotoModal({ onClose, onSuccess }) {
 
           <div>
             <label className="block text-sm font-medium text-gray-700 mb-2">
-              Title
+              {t('upload.title2')}
             </label>
             <input
               type="text"
@@ -138,7 +138,7 @@ export default function UploadPhotoModal({ onClose, onSuccess }) {
 
           <div>
             <label className="block text-sm font-medium text-gray-700 mb-2">
-              Description
+              {t('upload.description')}
             </label>
             <textarea
               className="w-full px-4 py-3 rounded-xl border-2 border-gray-200 focus:border-ocean-500 outline-none transition"
@@ -153,7 +153,7 @@ export default function UploadPhotoModal({ onClose, onSuccess }) {
           <div className="grid grid-cols-2 gap-4">
             <div>
               <label className="block text-sm font-medium text-gray-700 mb-2">
-                Price
+                {t('upload.price')}
               </label>
               <input
                 type="number"
@@ -169,7 +169,7 @@ export default function UploadPhotoModal({ onClose, onSuccess }) {
 
             <div>
               <label className="block text-sm font-medium text-gray-700 mb-2">
-                Currency
+                {t('upload.currency')}
               </label>
               <select
                 className="w-full px-4 py-3 rounded-xl border-2 border-gray-200 focus:border-ocean-500 outline-none transition"
@@ -189,7 +189,7 @@ export default function UploadPhotoModal({ onClose, onSuccess }) {
             disabled={loading}
             data-testid="upload-submit-btn"
           >
-            {loading ? 'Uploading & Generating AI Tags...' : 'Upload Photo'}
+            {loading ? t('upload.uploading') : t('upload.uploadBtn')}
           </button>
         </form>
       </div>

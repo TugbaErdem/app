@@ -96,6 +96,8 @@
   },
   "upload": {
     "title": "Fotoğraf Yükle",
+    "editTitle": "Fotoğrafı Düzenle",
+    "editDescription": "Fotoğraf detaylarını güncelle",
     "aiTagging": "Yapay zeka fotoğrafınız için otomatik olarak etiketler oluşturacak",
     "photo": "Fotoğraf",
     "clickUpload": "Yüklemek için tıklayın veya sürükleyip bırakın",
@@ -103,8 +105,11 @@
     "title2": "Başlık",
     "description": "Açıklama",
     "price": "Fiyat",
+    "currency": "Para Birimi",
     "uploadBtn": "Fotoğraf Yükle",
+    "updateBtn": "Fotoğrafı Güncelle",
     "uploading": "Yükleniyor ve Yapay Zeka Etiketleri Oluşturuluyor...",
+    "updating": "Güncelleniyor...",
     "success": "Fotoğraf başarıyla yüklendi!"
   },
   "payment": {

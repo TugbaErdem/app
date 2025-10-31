@@ -223,7 +223,7 @@ export default function PhotoGallery({ user, onLogout }) {
           onSuccess={() => {
             setShowPayment(false);
             setSelectedPhoto(null);
-            toast.success('Photo purchased successfully!');
+            toast.success(t('payment.success'));
           }}
         />
       )}

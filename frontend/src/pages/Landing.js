@@ -43,13 +43,13 @@ export default function Landing({ setUser }) {
         <div className="max-w-7xl mx-auto">
           <div className="text-center animate-slide-in-up">
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-ocean-700 mb-6 leading-tight">
-              Your Marketplace for
+              {t('landing.hero.title1')}
               <span className="block bg-gradient-to-r from-peach-500 to-ocean-500 bg-clip-text text-transparent">
-                Stunning Photography
+                {t('landing.hero.title2')}
               </span>
             </h1>
             <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto mb-12">
-              Discover, purchase, and sell breathtaking photos. Powered by AI technology for smart search and tagging.
+              {t('app.description')}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button 
@@ -58,7 +58,7 @@ export default function Landing({ setUser }) {
                 data-testid="buyer-signup-btn"
               >
                 <ShoppingBag className="inline mr-2" />
-                Start Buying
+                {t('buttons.startBuying')}
               </button>
               <button 
                 className="btn-primary text-lg px-8 py-4"
@@ -66,7 +66,7 @@ export default function Landing({ setUser }) {
                 data-testid="photographer-signup-btn"
               >
                 <Camera className="inline mr-2" />
-                Start Selling
+                {t('buttons.startSelling')}
               </button>
             </div>
           </div>

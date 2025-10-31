@@ -60,7 +60,9 @@ export default function PaymentModal({ photo, onClose, onSuccess }) {
         <div className="bg-ocean-50 rounded-xl p-4 mb-6">
           <div className="flex justify-between items-center">
             <span className="text-gray-700">Total Amount</span>
-            <span className="text-3xl font-bold text-peach-600" data-testid="payment-amount">₺{photo.price}</span>
+            <span className="text-3xl font-bold text-peach-600" data-testid="payment-amount">
+              {getCurrencySymbol(photo.currency || 'TRY')}{photo.price}
+            </span>
           </div>
         </div>
 

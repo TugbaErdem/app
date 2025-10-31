@@ -325,6 +325,16 @@ async def upload_photo(
     if user['role'] != UserRole.PHOTOGRAPHER:
         raise HTTPException(status_code=403, detail="Only photographers can upload photos")
     
+    # Validate required fields
+    if not title or title.strip() == "":
+        raise HTTPException(status_code=400, detail="Title is required")
+    
+    if not description or description.strip() == "":
+        raise HTTPException(status_code=400, detail="Description is required")
+    
+    if price <= 0:
+        raise HTTPException(status_code=400, detail="Price must be greater than 0")
+    
     # Read image
     image_data = await file.read()
     
@@ -342,8 +352,8 @@ async def upload_photo(
     photo = Photo(
         photographer_id=user['id'],
         photographer_name=user['name'],
-        title=title,
-        description=description,
+        title=title.strip(),
+        description=description.strip(),
         price=price,
         currency=currency,
         tags=tags,

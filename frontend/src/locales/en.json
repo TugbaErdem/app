@@ -96,6 +96,8 @@
   },
   "upload": {
     "title": "Upload Photo",
+    "editTitle": "Edit Photo",
+    "editDescription": "Update photo details",
     "aiTagging": "AI will automatically generate tags for your photo",
     "photo": "Photo",
     "clickUpload": "Click to upload or drag and drop",
@@ -103,8 +105,11 @@
     "title2": "Title",
     "description": "Description",
     "price": "Price",
+    "currency": "Currency",
     "uploadBtn": "Upload Photo",
+    "updateBtn": "Update Photo",
     "uploading": "Uploading & Generating AI Tags...",
+    "updating": "Updating...",
     "success": "Photo uploaded successfully!"
   },
   "payment": {

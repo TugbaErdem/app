@@ -1,0 +1,172 @@
+import { useState } from "react";
+import { X, Upload, Sparkles } from "lucide-react";
+import { api } from "@/App";
+import { toast } from "sonner";
+
+export default function UploadPhotoModal({ onClose, onSuccess }) {
+  const [file, setFile] = useState(null);
+  const [preview, setPreview] = useState(null);
+  const [formData, setFormData] = useState({
+    title: '',
+    description: '',
+    price: '',
+  });
+  const [loading, setLoading] = useState(false);
+
+  const handleFileChange = (e) => {
+    const selectedFile = e.target.files[0];
+    if (selectedFile) {
+      setFile(selectedFile);
+      const reader = new FileReader();
+      reader.onloadend = () => {
+        setPreview(reader.result);
+      };
+      reader.readAsDataURL(selectedFile);
+    }
+  };
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    if (!file) {
+      toast.error('Please select a photo');
+      return;
+    }
+
+    setLoading(true);
+
+    try {
+      const formDataToSend = new FormData();
+      formDataToSend.append('file', file);
+      formDataToSend.append('title', formData.title);
+      formDataToSend.append('description', formData.description);
+      formDataToSend.append('price', formData.price);
+
+      await api.post('/photos/upload', formDataToSend, {
+        headers: { 'Content-Type': 'multipart/form-data' }
+      });
+
+      onSuccess();
+    } catch (error) {
+      toast.error(error.response?.data?.detail || 'Upload failed');
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  return (
+    <div className="fixed inset-0 bg-black/70 z-50 flex items-center justify-center p-6" onClick={onClose}>
+      <div 
+        className="bg-white rounded-3xl max-w-2xl w-full p-8 relative max-h-[90vh] overflow-y-auto"
+        onClick={(e) => e.stopPropagation()}
+        data-testid="upload-modal"
+      >
+        <button 
+          className="absolute top-4 right-4 text-gray-400 hover:text-gray-600"
+          onClick={onClose}
+          data-testid="close-upload-modal-btn"
+        >
+          <X className="w-6 h-6" />
+        </button>
+
+        <h2 className="text-3xl font-bold text-ocean-700 mb-2" data-testid="upload-modal-title">
+          Upload Photo
+        </h2>
+        <p className="text-gray-600 mb-6 flex items-center gap-2">
+          <Sparkles className="w-4 h-4 text-peach-500" />
+          AI will automatically generate tags for your photo
+        </p>
+
+        <form onSubmit={handleSubmit} className="space-y-6">
+          {/* File Upload */}
+          <div>
+            <label className="block text-sm font-medium text-gray-700 mb-2">
+              Photo
+            </label>
+            {preview ? (
+              <div className="relative">
+                <img src={preview} alt="Preview" className="w-full h-64 object-cover rounded-xl" />
+                <button
+                  type="button"
+                  className="absolute top-2 right-2 bg-red-500 text-white p-2 rounded-full hover:bg-red-600"
+                  onClick={() => {
+                    setFile(null);
+                    setPreview(null);
+                  }}
+                  data-testid="remove-photo-btn"
+                >
+                  <X className="w-4 h-4" />
+                </button>
+              </div>
+            ) : (
+              <label className="border-2 border-dashed border-gray-300 rounded-xl p-12 flex flex-col items-center justify-center cursor-pointer hover:border-ocean-500 transition" data-testid="file-upload-area">
+                <Upload className="w-12 h-12 text-gray-400 mb-4" />
+                <p className="text-gray-600 mb-2">Click to upload or drag and drop</p>
+                <p className="text-sm text-gray-400">PNG, JPG up to 10MB</p>
+                <input
+                  type="file"
+                  className="hidden"
+                  accept="image/*"
+                  onChange={handleFileChange}
+                  data-testid="file-input"
+                />
+              </label>
+            )}
+          </div>
+
+          <div>
+            <label className="block text-sm font-medium text-gray-700 mb-2">
+              Title
+            </label>
+            <input
+              type="text"
+              className="w-full px-4 py-3 rounded-xl border-2 border-gray-200 focus:border-ocean-500 outline-none transition"
+              value={formData.title}
+              onChange={(e) => setFormData({ ...formData, title: e.target.value })}
+              required
+              data-testid="title-input"
+            />
+          </div>
+
+          <div>
+            <label className="block text-sm font-medium text-gray-700 mb-2">
+              Description
+            </label>
+            <textarea
+              className="w-full px-4 py-3 rounded-xl border-2 border-gray-200 focus:border-ocean-500 outline-none transition"
+              rows="3"
+              value={formData.description}
+              onChange={(e) => setFormData({ ...formData, description: e.target.value })}
+              required
+              data-testid="description-input"
+            />
+          </div>
+
+          <div>
+            <label className="block text-sm font-medium text-gray-700 mb-2">
+              Price (₺)
+            </label>
+            <input
+              type="number"
+              step="0.01"
+              min="0"
+              className="w-full px-4 py-3 rounded-xl border-2 border-gray-200 focus:border-ocean-500 outline-none transition"
+              value={formData.price}
+              onChange={(e) => setFormData({ ...formData, price: e.target.value })}
+              required
+              data-testid="price-input"
+            />
+          </div>
+
+          <button
+            type="submit"
+            className="w-full btn-primary py-4 text-lg"
+            disabled={loading}
+            data-testid="upload-submit-btn"
+          >
+            {loading ? 'Uploading & Generating AI Tags...' : 'Upload Photo'}
+          </button>
+        </form>
+      </div>
+    </div>
+  );
+}

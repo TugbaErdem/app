@@ -195,7 +195,9 @@ export default function PhotoGallery({ user, onLogout }) {
               <div className="flex items-center justify-between border-t pt-6">
                 <div>
                   <p className="text-sm text-gray-500">Price</p>
-                  <p className="text-4xl font-bold text-peach-600" data-testid="modal-photo-price">₺{selectedPhoto.price}</p>
+                  <p className="text-4xl font-bold text-peach-600" data-testid="modal-photo-price">
+                    {getCurrencySymbol(selectedPhoto.currency || 'TRY')}{selectedPhoto.price}
+                  </p>
                 </div>
                 {user.role === 'buyer' && (
                   <button 

@@ -4,6 +4,8 @@ import { api } from "@/App";
 import { toast } from "sonner";
 import { useNavigate } from "react-router-dom";
 import PaymentModal from "@/components/PaymentModal";
+import Logo from "@/components/Logo";
+import LanguageSwitcher from "@/components/LanguageSwitcher";
 
 export default function PhotoGallery({ user, onLogout }) {
   const [photos, setPhotos] = useState([]);

@@ -143,20 +143,37 @@ export default function UploadPhotoModal({ onClose, onSuccess }) {
             />
           </div>
 
-          <div>
-            <label className="block text-sm font-medium text-gray-700 mb-2">
-              Price (₺)
-            </label>
-            <input
-              type="number"
-              step="0.01"
-              min="0"
-              className="w-full px-4 py-3 rounded-xl border-2 border-gray-200 focus:border-ocean-500 outline-none transition"
-              value={formData.price}
-              onChange={(e) => setFormData({ ...formData, price: e.target.value })}
-              required
-              data-testid="price-input"
-            />
+          <div className="grid grid-cols-2 gap-4">
+            <div>
+              <label className="block text-sm font-medium text-gray-700 mb-2">
+                Price
+              </label>
+              <input
+                type="number"
+                step="0.01"
+                min="0"
+                className="w-full px-4 py-3 rounded-xl border-2 border-gray-200 focus:border-ocean-500 outline-none transition"
+                value={formData.price}
+                onChange={(e) => setFormData({ ...formData, price: e.target.value })}
+                required
+                data-testid="price-input"
+              />
+            </div>
+
+            <div>
+              <label className="block text-sm font-medium text-gray-700 mb-2">
+                Currency
+              </label>
+              <select
+                className="w-full px-4 py-3 rounded-xl border-2 border-gray-200 focus:border-ocean-500 outline-none transition"
+                value={formData.currency}
+                onChange={(e) => setFormData({ ...formData, currency: e.target.value })}
+                data-testid="currency-select"
+              >
+                <option value="TRY">₺ TRY (Turkish Lira)</option>
+                <option value="USD">$ USD (US Dollar)</option>
+              </select>
+            </div>
           </div>
 
           <button

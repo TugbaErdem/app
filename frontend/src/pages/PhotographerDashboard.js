@@ -1,0 +1,209 @@
+import { useState, useEffect } from "react";
+import { Camera, LogOut, Upload, Plus, Trash2, DollarSign } from "lucide-react";
+import { api } from "@/App";
+import { toast } from "sonner";
+import { useNavigate } from "react-router-dom";
+import UploadPhotoModal from "@/components/UploadPhotoModal";
+
+export default function PhotographerDashboard({ user, onLogout }) {
+  const [photos, setPhotos] = useState([]);
+  const [sales, setSales] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [showUpload, setShowUpload] = useState(false);
+  const navigate = useNavigate();
+
+  useEffect(() => {
+    loadData();
+  }, []);
+
+  const loadData = async () => {
+    try {
+      const [photosRes, salesRes] = await Promise.all([
+        api.get('/photos', { params: { photographer_id: user.id } }),
+        api.get('/photographer/sales')
+      ]);
+      setPhotos(photosRes.data);
+      setSales(salesRes.data);
+    } catch (error) {
+      toast.error('Failed to load data');
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  const deletePhoto = async (photoId) => {
+    if (!window.confirm('Are you sure you want to delete this photo?')) return;
+    
+    try {
+      await api.delete(`/photos/${photoId}`);
+      toast.success('Photo deleted successfully');
+      loadData();
+    } catch (error) {
+      toast.error('Failed to delete photo');
+    }
+  };
+
+  const totalRevenue = sales.reduce((sum, sale) => sum + sale.price, 0);
+
+  return (
+    <div className="min-h-screen bg-gradient-to-br from-peach-50 to-ocean-50">
+      {/* Header */}
+      <header className="fixed top-0 w-full z-50 glass-effect">
+        <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+          <div className="flex items-center gap-2 cursor-pointer" onClick={() => navigate('/gallery')} data-testid="logo-link">
+            <Camera className="w-8 h-8 text-ocean-500" />
+            <span className="text-2xl font-bold text-ocean-700">PhotoBazaar</span>
+          </div>
+          <div className="flex items-center gap-4">
+            <button 
+              className="px-6 py-2 rounded-full bg-ocean-500 text-white hover:bg-ocean-600 transition"
+              onClick={() => navigate('/gallery')}
+              data-testid="gallery-btn"
+            >
+              Gallery
+            </button>
+            <button 
+              className="px-6 py-2 rounded-full bg-gray-200 text-gray-700 hover:bg-gray-300 transition"
+              onClick={onLogout}
+              data-testid="logout-btn"
+            >
+              <LogOut className="w-4 h-4 inline mr-2" />
+              Logout
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <div className="pt-24 px-6 pb-12">
+        <div className="max-w-7xl mx-auto">
+          {/* Welcome Section */}
+          <div className="mb-12 flex justify-between items-center">
+            <div>
+              <h1 className="text-4xl sm:text-5xl font-bold text-ocean-700 mb-4" data-testid="dashboard-title">
+                Photographer Studio
+              </h1>
+              <p className="text-lg text-gray-600">Welcome back, {user.name}!</p>
+            </div>
+            <button 
+              className="btn-primary flex items-center gap-2"
+              onClick={() => setShowUpload(true)}
+              data-testid="upload-photo-btn"
+            >
+              <Upload className="w-5 h-5" />
+              Upload Photo
+            </button>
+          </div>
+
+          {/* Stats */}
+          <div className="grid md:grid-cols-3 gap-6 mb-12">
+            <div className="bg-white rounded-2xl p-6 shadow-lg">
+              <div className="flex items-center gap-4">
+                <div className="w-12 h-12 bg-ocean-100 rounded-xl flex items-center justify-center">
+                  <Camera className="w-6 h-6 text-ocean-600" />
+                </div>
+                <div>
+                  <p className="text-sm text-gray-500">Total Photos</p>
+                  <p className="text-3xl font-bold text-ocean-700" data-testid="total-photos">{photos.length}</p>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-white rounded-2xl p-6 shadow-lg">
+              <div className="flex items-center gap-4">
+                <div className="w-12 h-12 bg-peach-100 rounded-xl flex items-center justify-center">
+                  <DollarSign className="w-6 h-6 text-peach-600" />
+                </div>
+                <div>
+                  <p className="text-sm text-gray-500">Total Sales</p>
+                  <p className="text-3xl font-bold text-peach-600" data-testid="total-sales">{sales.length}</p>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-white rounded-2xl p-6 shadow-lg">
+              <div className="flex items-center gap-4">
+                <div className="w-12 h-12 bg-gradient-to-br from-peach-100 to-ocean-100 rounded-xl flex items-center justify-center">
+                  <DollarSign className="w-6 h-6 text-ocean-600" />
+                </div>
+                <div>
+                  <p className="text-sm text-gray-500">Total Revenue</p>
+                  <p className="text-3xl font-bold text-ocean-700" data-testid="total-revenue">
+                    ₺{totalRevenue.toFixed(2)}
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* My Photos */}
+          <div className="bg-white rounded-3xl p-8 shadow-lg">
+            <h2 className="text-3xl font-bold text-ocean-700 mb-6">My Photos</h2>
+            {loading ? (
+              <div className="flex justify-center py-12">
+                <div className="animate-spin rounded-full h-12 w-12 border-t-4 border-ocean-500"></div>
+              </div>
+            ) : photos.length === 0 ? (
+              <div className="text-center py-12" data-testid="no-photos-message">
+                <p className="text-xl text-gray-500 mb-6">You haven't uploaded any photos yet</p>
+                <button 
+                  className="btn-primary"
+                  onClick={() => setShowUpload(true)}
+                  data-testid="upload-first-photo-btn"
+                >
+                  <Upload className="w-5 h-5 inline mr-2" />
+                  Upload Your First Photo
+                </button>
+              </div>
+            ) : (
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6" data-testid="photos-grid">
+                {photos.map((photo) => (
+                  <div key={photo.id} className="bg-gray-50 rounded-2xl overflow-hidden hover-lift" data-testid={`photo-${photo.id}`}>
+                    <div className="aspect-square bg-gray-200">
+                      <img 
+                        src={`data:image/jpeg;base64,${photo.watermark_image}`}
+                        alt={photo.title}
+                        className="w-full h-full object-cover"
+                      />
+                    </div>
+                    <div className="p-4">
+                      <h3 className="font-bold text-lg text-ocean-700 mb-2 truncate" data-testid={`photo-title-${photo.id}`}>
+                        {photo.title}
+                      </h3>
+                      <div className="flex items-center justify-between mb-4">
+                        <span className="text-2xl font-bold text-peach-600" data-testid={`photo-price-${photo.id}`}>
+                          ₺{photo.price}
+                        </span>
+                        <div className="text-sm text-gray-500">
+                          {photo.tags.length} tags
+                        </div>
+                      </div>
+                      <button 
+                        className="w-full bg-red-500 text-white py-2 rounded-full hover:bg-red-600 transition"
+                        onClick={() => deletePhoto(photo.id)}
+                        data-testid={`delete-btn-${photo.id}`}
+                      >
+                        <Trash2 className="w-4 h-4 inline mr-2" />
+                        Delete
+                      </button>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            )}
+          </div>
+        </div>
+      </div>
+
+      {showUpload && (
+        <UploadPhotoModal 
+          onClose={() => setShowUpload(false)}
+          onSuccess={() => {
+            setShowUpload(false);
+            loadData();
+            toast.success('Photo uploaded successfully!');
+          }}
+        />
+      )}
+    </div>
+  );
+}

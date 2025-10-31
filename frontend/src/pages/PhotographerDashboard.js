@@ -1,9 +1,10 @@
 import { useState, useEffect } from "react";
-import { Camera, LogOut, Upload, Plus, Trash2, DollarSign } from "lucide-react";
+import { Camera, LogOut, Upload, Plus, Trash2, DollarSign, Edit } from "lucide-react";
 import { api } from "@/App";
 import { toast } from "sonner";
 import { useNavigate } from "react-router-dom";
 import UploadPhotoModal from "@/components/UploadPhotoModal";
+import EditPhotoModal from "@/components/EditPhotoModal";
 import Logo from "@/components/Logo";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 

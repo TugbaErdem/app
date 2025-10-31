@@ -148,7 +148,7 @@ export default function PhotoGallery({ user, onLogout }) {
                       {photo.title}
                     </h3>
                     <p className="text-sm text-gray-600 mb-2 truncate">
-                      by {photo.photographer_name}
+                      {t('gallery.by')} {photo.photographer_name}
                     </p>
                     <div className="flex items-center justify-between">
                       <span className="text-2xl font-bold text-peach-600" data-testid={`photo-price-${photo.id}`}>

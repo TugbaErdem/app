@@ -118,17 +118,17 @@ export default function Landing({ setUser }) {
         <div className="max-w-4xl mx-auto text-center">
           <div className="bg-gradient-to-r from-ocean-500 to-peach-500 rounded-3xl p-12 shadow-2xl animate-float">
             <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
-              Ready to Start Your Journey?
+              {t('landing.cta.title')}
             </h2>
             <p className="text-white/90 text-lg mb-8">
-              Join thousands of photographers and buyers in our vibrant marketplace
+              {t('landing.cta.description')}
             </p>
             <button 
               className="bg-white text-ocean-700 px-8 py-4 rounded-full font-bold text-lg hover:scale-105 transition"
               onClick={() => openAuth('register', 'buyer')}
               data-testid="cta-get-started-btn"
             >
-              Get Started Now
+              {t('buttons.getStarted')}
             </button>
           </div>
         </div>
@@ -137,7 +137,7 @@ export default function Landing({ setUser }) {
       {/* Footer */}
       <footer className="bg-ocean-700 text-white py-8 px-6">
         <div className="max-w-7xl mx-auto text-center">
-          <p className="text-ocean-100">© 2025 PhotoBazaar. All rights reserved.</p>
+          <p className="text-ocean-100">{t('landing.footer')}</p>
         </div>
       </footer>
 

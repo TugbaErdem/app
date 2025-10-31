@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { Camera, LogOut, ShoppingBag, Download } from "lucide-react";
+import { useTranslation } from "react-i18next";
 import { api } from "@/App";
 import { toast } from "sonner";
 import { useNavigate } from "react-router-dom";

@@ -8,6 +8,7 @@ import Logo from "@/components/Logo";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 
 export default function BuyerDashboard({ user, onLogout }) {
+  const { t } = useTranslation();
   const [purchases, setPurchases] = useState([]);
   const [loading, setLoading] = useState(true);
   const navigate = useNavigate();

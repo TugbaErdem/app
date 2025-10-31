@@ -50,6 +50,10 @@ export default function PhotoGallery({ user, onLogout }) {
     setShowPayment(true);
   };
 
+  const getCurrencySymbol = (currency) => {
+    return currency === 'USD' ? '$' : '₺';
+  };
+
   return (
     <div className="min-h-screen bg-gradient-to-br from-peach-50 to-ocean-50">
       {/* Header */}

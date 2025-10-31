@@ -26,7 +26,7 @@ export default function PhotoGallery({ user, onLogout }) {
       const res = await api.get('/photos');
       setPhotos(res.data);
     } catch (error) {
-      toast.error('Failed to load photos');
+      toast.error(t('messages.loadPhotosFailed'));
     } finally {
       setLoading(false);
     }
@@ -38,7 +38,7 @@ export default function PhotoGallery({ user, onLogout }) {
       const res = await api.get('/photos', { params: { search } });
       setPhotos(res.data);
     } catch (error) {
-      toast.error('Search failed');
+      toast.error(t('messages.searchFailed'));
     } finally {
       setLoading(false);
     }

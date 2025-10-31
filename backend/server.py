@@ -281,6 +281,7 @@ async def upload_photo(
     title: str = "",
     description: str = "",
     price: float = 0,
+    currency: str = "TRY",
     album_id: Optional[str] = None,
     user: dict = Depends(get_current_user)
 ):
@@ -307,6 +308,7 @@ async def upload_photo(
         title=title,
         description=description,
         price=price,
+        currency=currency,
         tags=tags,
         watermark_image=watermark_base64,
         original_image=original_base64,

@@ -3,6 +3,7 @@ import { Camera, Sparkles, ShoppingBag, TrendingUp } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import AuthModal from "@/components/AuthModal";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
+import Logo from "@/components/Logo";
 
 export default function Landing({ setUser }) {
   const { t } = useTranslation();

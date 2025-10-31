@@ -5,6 +5,7 @@ import AuthModal from "@/components/AuthModal";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 
 export default function Landing({ setUser }) {
+  const { t } = useTranslation();
   const [showAuth, setShowAuth] = useState(false);
   const [authMode, setAuthMode] = useState('login');
   const [authRole, setAuthRole] = useState('buyer');

@@ -186,20 +186,30 @@ export default function PhotographerDashboard({ user, onLogout }) {
                       </h3>
                       <div className="flex items-center justify-between mb-4">
                         <span className="text-2xl font-bold text-peach-600" data-testid={`photo-price-${photo.id}`}>
-                          ₺{photo.price}
+                          {getCurrencySymbol(photo.currency || 'TRY')}{photo.price}
                         </span>
                         <div className="text-sm text-gray-500">
                           {photo.tags.length} tags
                         </div>
                       </div>
-                      <button 
-                        className="w-full bg-red-500 text-white py-2 rounded-full hover:bg-red-600 transition"
-                        onClick={() => deletePhoto(photo.id)}
-                        data-testid={`delete-btn-${photo.id}`}
-                      >
-                        <Trash2 className="w-4 h-4 inline mr-2" />
-                        Delete
-                      </button>
+                      <div className="flex gap-2">
+                        <button 
+                          className="flex-1 bg-ocean-500 text-white py-2 rounded-full hover:bg-ocean-600 transition"
+                          onClick={() => openEditModal(photo)}
+                          data-testid={`edit-btn-${photo.id}`}
+                        >
+                          <Edit className="w-4 h-4 inline mr-2" />
+                          Edit
+                        </button>
+                        <button 
+                          className="flex-1 bg-red-500 text-white py-2 rounded-full hover:bg-red-600 transition"
+                          onClick={() => deletePhoto(photo.id)}
+                          data-testid={`delete-btn-${photo.id}`}
+                        >
+                          <Trash2 className="w-4 h-4 inline mr-2" />
+                          Delete
+                        </button>
+                      </div>
                     </div>
                   </div>
                 ))}

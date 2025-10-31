@@ -31,7 +31,12 @@ export default function UploadPhotoModal({ onClose, onSuccess }) {
   const handleSubmit = async (e) => {
     e.preventDefault();
     if (!file) {
-      toast.error('Please select a photo');
+      toast.error(t('messages.selectPhoto'));
+      return;
+    }
+
+    if (!formData.price || parseFloat(formData.price) <= 0) {
+      toast.error('Please enter a valid price');
       return;
     }
 
@@ -42,7 +47,7 @@ export default function UploadPhotoModal({ onClose, onSuccess }) {
       formDataToSend.append('file', file);
       formDataToSend.append('title', formData.title);
       formDataToSend.append('description', formData.description);
-      formDataToSend.append('price', formData.price);
+      formDataToSend.append('price', parseFloat(formData.price));
       formDataToSend.append('currency', formData.currency);
 
       await api.post('/photos/upload', formDataToSend, {
@@ -51,7 +56,7 @@ export default function UploadPhotoModal({ onClose, onSuccess }) {
 
       onSuccess();
     } catch (error) {
-      toast.error(error.response?.data?.detail || 'Upload failed');
+      toast.error(error.response?.data?.detail || t('messages.uploadFailed'));
     } finally {
       setLoading(false);
     }

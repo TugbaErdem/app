@@ -1,6 +1,8 @@
 import { useState } from "react";
 import { Camera, Sparkles, ShoppingBag, TrendingUp } from "lucide-react";
+import { useTranslation } from "react-i18next";
 import AuthModal from "@/components/AuthModal";
+import LanguageSwitcher from "@/components/LanguageSwitcher";
 
 export default function Landing({ setUser }) {
   const [showAuth, setShowAuth] = useState(false);

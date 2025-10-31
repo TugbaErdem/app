@@ -41,6 +41,7 @@ export default function UploadPhotoModal({ onClose, onSuccess }) {
       formDataToSend.append('title', formData.title);
       formDataToSend.append('description', formData.description);
       formDataToSend.append('price', formData.price);
+      formDataToSend.append('currency', formData.currency);
 
       await api.post('/photos/upload', formDataToSend, {
         headers: { 'Content-Type': 'multipart/form-data' }

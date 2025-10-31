@@ -53,7 +53,7 @@ export default function AuthModal({ mode, role, onClose, setUser }) {
         </button>
 
         <h2 className="text-3xl font-bold text-ocean-700 mb-6" data-testid="auth-modal-title">
-          {isLogin ? 'Welcome Back' : 'Create Account'}
+          {isLogin ? t('auth.welcomeBack') : t('auth.createAccount')}
         </h2>
 
         <form onSubmit={handleSubmit} className="space-y-4">

@@ -2,7 +2,8 @@
   "app": {
     "name": "PhotoBazaar",
     "tagline": "Muhteşem Fotoğraflar İçin Pazaryeriniz",
-    "description": "Nefes kesici fotoğrafları keşfedin, satın alın ve satın. Akıllı arama ve etiketleme için yapay zeka teknolojisi ile desteklenmektedir."
+    "description": "Nefes kesici fotoğrafları keşfedin, satın alın ve satın. Akıllı arama ve etiketleme için yapay zeka teknolojisi ile desteklenmektedir.",
+    "foreword": "Selam yolcu, yoldaki güzel insan!\n\nGözüne ve gönlüne dokunan her manzarayı, her ayrıntıyı fotoğraflamayı unutma. Çünkü senin sıradan bulduğun bir kare, başka birine ilham olabilir. Kendi sayfana yükle, hikayeni paylaş ve güzellik senin aracılığınla muradına ulaşsın.\n\nUnutma, yol sadece yürüyenleri değil, görenleri de ödüllendirir."
   },
   "nav": {
     "signIn": "Giriş Yap",

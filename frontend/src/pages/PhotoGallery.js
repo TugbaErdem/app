@@ -150,7 +150,7 @@ export default function PhotoGallery({ user, onLogout }) {
                     </p>
                     <div className="flex items-center justify-between">
                       <span className="text-2xl font-bold text-peach-600" data-testid={`photo-price-${photo.id}`}>
-                        ₺{photo.price}
+                        {getCurrencySymbol(photo.currency || 'TRY')}{photo.price}
                       </span>
                       <div className="flex gap-1">
                         {photo.tags.slice(0, 2).map((tag, idx) => (

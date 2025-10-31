@@ -5,6 +5,7 @@ import { api } from "@/App";
 import { toast } from "sonner";
 
 export default function UploadPhotoModal({ onClose, onSuccess }) {
+  const { t } = useTranslation();
   const [file, setFile] = useState(null);
   const [preview, setPreview] = useState(null);
   const [formData, setFormData] = useState({

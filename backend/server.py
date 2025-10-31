@@ -516,9 +516,17 @@ async def process_payment(payment: PaymentRequest, user: dict = Depends(get_curr
     purchase_dict['created_at'] = purchase_dict['created_at'].isoformat()
     await db.purchases.insert_one(purchase_dict)
     
+    # Send photo to buyer's email
+    await send_photo_email(
+        buyer_email=user['email'],
+        buyer_name=user['name'],
+        photo_title=photo['title'],
+        photo_base64=photo['original_image']
+    )
+    
     return {
         'success': True,
-        'message': 'Payment processed successfully',
+        'message': 'Payment processed successfully. Photo sent to your email!',
         'purchase_id': purchase.id,
         'photo_id': payment.photo_id
     }

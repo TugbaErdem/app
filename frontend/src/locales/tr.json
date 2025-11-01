@@ -27,6 +27,13 @@
       "title1": "Muhteşem Fotoğraflar İçin",
       "title2": "Pazaryeriniz"
     },
+    "photographerGuide": {
+      "title": "Fotoğrafçıysanız, bu yöntemleri denemelisiniz:",
+      "step1": "📸 Fotoğrafınızı çekin ve yükleyin",
+      "step2": "🏷️ Yapay zeka otomatik olarak etiketleyecek",
+      "step3": "🔗 Kolay paylaşım için QR kodu oluşturun",
+      "step4": "💰 Sahibini bulmasını bekleyin ve kazanın"
+    },
     "features": {
       "title": "Neden PhotoBazaar?",
       "aiTagging": {

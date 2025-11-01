@@ -164,15 +164,21 @@ def add_watermark(image_data: bytes, text: str = "WATERMARK") -> bytes:
     
     # Calculate text size and position
     width, height = img.size
-    font_size = int(min(width, height) * 0.08)
+    
+    # Ensure minimum font size to avoid errors
+    font_size = max(int(min(width, height) * 0.08), 12)
+    
     try:
         font = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", font_size)
     except:
         font = ImageFont.load_default()
     
+    # Calculate step size with minimum value
+    step_size = max(int(font_size * 3), 50)
+    
     # Draw watermark diagonally
-    for i in range(0, width + height, int(font_size * 3)):
-        for j in range(-height, width, int(font_size * 3)):
+    for i in range(0, width + height, step_size):
+        for j in range(-height, width, step_size):
             draw.text((j, i), text, fill=(255, 255, 255, 80), font=font)
     
     # Merge

@@ -57,6 +57,35 @@ export default function Landing({ setUser }) {
             </p>
           </div>
 
+          {/* Photographer Guide */}
+          <div className="max-w-4xl mx-auto mb-12">
+            <div className="bg-gradient-to-r from-ocean-500 to-peach-500 rounded-3xl p-1 shadow-xl">
+              <div className="bg-white rounded-3xl p-8">
+                <h2 className="text-2xl sm:text-3xl font-bold text-ocean-700 mb-6 text-center">
+                  {t('landing.photographerGuide.title')}
+                </h2>
+                <div className="grid sm:grid-cols-2 gap-4">
+                  <div className="flex items-start gap-3 p-4 bg-ocean-50 rounded-xl">
+                    <span className="text-2xl">{t('landing.photographerGuide.step1').split(' ')[0]}</span>
+                    <p className="text-gray-700 font-medium">{t('landing.photographerGuide.step1').substring(3)}</p>
+                  </div>
+                  <div className="flex items-start gap-3 p-4 bg-peach-50 rounded-xl">
+                    <span className="text-2xl">{t('landing.photographerGuide.step2').split(' ')[0]}</span>
+                    <p className="text-gray-700 font-medium">{t('landing.photographerGuide.step2').substring(3)}</p>
+                  </div>
+                  <div className="flex items-start gap-3 p-4 bg-peach-50 rounded-xl">
+                    <span className="text-2xl">{t('landing.photographerGuide.step3').split(' ')[0]}</span>
+                    <p className="text-gray-700 font-medium">{t('landing.photographerGuide.step3').substring(3)}</p>
+                  </div>
+                  <div className="flex items-start gap-3 p-4 bg-ocean-50 rounded-xl">
+                    <span className="text-2xl">{t('landing.photographerGuide.step4').split(' ')[0]}</span>
+                    <p className="text-gray-700 font-medium">{t('landing.photographerGuide.step4').substring(3)}</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
           {/* Featured Hero Image */}
           <div className="max-w-5xl mx-auto mb-12 animate-fade-in">
             <div className="relative rounded-3xl overflow-hidden shadow-2xl hover-lift">

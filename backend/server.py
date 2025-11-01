@@ -315,11 +315,11 @@ async def get_me(user: dict = Depends(get_current_user)):
 @api_router.post("/photos/upload")
 async def upload_photo(
     file: UploadFile = File(...),
-    title: str = "",
-    description: str = "",
-    price: float = 0,
-    currency: str = "TRY",
-    album_id: Optional[str] = None,
+    title: str = Form(""),
+    description: str = Form(""),
+    price: float = Form(0),
+    currency: str = Form("TRY"),
+    album_id: Optional[str] = Form(None),
     user: dict = Depends(get_current_user)
 ):
     if user['role'] != UserRole.PHOTOGRAPHER:

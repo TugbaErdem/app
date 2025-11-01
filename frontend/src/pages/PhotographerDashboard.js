@@ -266,6 +266,16 @@ export default function PhotographerDashboard({ user, onLogout }) {
           }}
         />
       )}
+
+      {showQRCode && selectedPhoto && (
+        <QRCodeModal 
+          photo={selectedPhoto}
+          onClose={() => {
+            setShowQRCode(false);
+            setSelectedPhoto(null);
+          }}
+        />
+      )}
     </div>
   );
 }

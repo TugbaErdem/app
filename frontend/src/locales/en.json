@@ -27,6 +27,13 @@
       "title1": "Your Marketplace for",
       "title2": "Stunning Photography"
     },
+    "photographerGuide": {
+      "title": "If you're a photographer, you should try these methods:",
+      "step1": "📸 Take and upload your photo",
+      "step2": "🏷️ AI will automatically tag and categorize it",
+      "step3": "🔗 Generate a QR code for easy sharing",
+      "step4": "💰 Wait for it to find its owner and earn"
+    },
     "features": {
       "title": "Why Choose PhotoBazaar?",
       "aiTagging": {

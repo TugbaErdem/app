@@ -204,23 +204,33 @@ export default function PhotographerDashboard({ user, onLogout }) {
                           {photo.tags.length} tags
                         </div>
                       </div>
-                      <div className="flex gap-2">
+                      <div className="space-y-2">
                         <button 
-                          className="flex-1 bg-ocean-500 text-white py-2 rounded-full hover:bg-ocean-600 transition"
-                          onClick={() => openEditModal(photo)}
-                          data-testid={`edit-btn-${photo.id}`}
+                          className="w-full bg-gradient-to-r from-ocean-500 to-peach-500 text-white py-2 rounded-full hover:opacity-90 transition flex items-center justify-center gap-2"
+                          onClick={() => openQRCodeModal(photo)}
+                          data-testid={`qr-btn-${photo.id}`}
                         >
-                          <Edit className="w-4 h-4 inline mr-2" />
-                          Edit
+                          <QrCode className="w-4 h-4" />
+                          Create QR Code
                         </button>
-                        <button 
-                          className="flex-1 bg-red-500 text-white py-2 rounded-full hover:bg-red-600 transition"
-                          onClick={() => deletePhoto(photo.id)}
-                          data-testid={`delete-btn-${photo.id}`}
-                        >
-                          <Trash2 className="w-4 h-4 inline mr-2" />
-                          Delete
-                        </button>
+                        <div className="flex gap-2">
+                          <button 
+                            className="flex-1 bg-ocean-500 text-white py-2 rounded-full hover:bg-ocean-600 transition text-sm"
+                            onClick={() => openEditModal(photo)}
+                            data-testid={`edit-btn-${photo.id}`}
+                          >
+                            <Edit className="w-4 h-4 inline mr-1" />
+                            Edit
+                          </button>
+                          <button 
+                            className="flex-1 bg-red-500 text-white py-2 rounded-full hover:bg-red-600 transition text-sm"
+                            onClick={() => deletePhoto(photo.id)}
+                            data-testid={`delete-btn-${photo.id}`}
+                          >
+                            <Trash2 className="w-4 h-4 inline mr-1" />
+                            Delete
+                          </button>
+                        </div>
                       </div>
                     </div>
                   </div>

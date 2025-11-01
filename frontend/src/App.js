@@ -60,6 +60,7 @@ function App() {
       <BrowserRouter>
         <Routes>
           <Route path="/" element={!user ? <Landing setUser={setUser} /> : <Navigate to="/gallery" />} />
+          <Route path="/purchase/:photoId" element={<DirectPurchase />} />
           <Route path="/gallery" element={user ? <PhotoGallery user={user} onLogout={handleLogout} /> : <Navigate to="/" />} />
           <Route path="/dashboard" element={
             user ? (

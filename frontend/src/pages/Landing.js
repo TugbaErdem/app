@@ -43,8 +43,18 @@ export default function Landing({ setUser }) {
       </header>
 
       {/* Hero Section */}
-      <section className="pt-32 pb-20 px-6">
-        <div className="max-w-7xl mx-auto">
+      <section className="pt-32 pb-20 px-6 relative">
+        {/* Background Image */}
+        <div className="absolute inset-0 z-0 opacity-20">
+          <img 
+            src="https://customer-assets.emergentagent.com/job_photobazaar-7/artifacts/rat7y1vc_anaf.JPG"
+            alt="Photography background"
+            className="w-full h-full object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-white via-transparent to-white"></div>
+        </div>
+
+        <div className="max-w-7xl mx-auto relative z-10">
           <div className="text-center animate-slide-in-up">
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-ocean-700 mb-6 leading-tight">
               {t('landing.hero.title1')}

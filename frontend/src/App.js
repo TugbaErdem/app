@@ -7,6 +7,7 @@ import AuthModal from "@/components/AuthModal";
 import BuyerDashboard from "@/pages/BuyerDashboard";
 import PhotographerDashboard from "@/pages/PhotographerDashboard";
 import PhotoGallery from "@/pages/PhotoGallery";
+import DirectPurchase from "@/pages/DirectPurchase";
 import { Toaster } from "@/components/ui/sonner";
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;

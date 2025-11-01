@@ -57,6 +57,11 @@ export default function PhotographerDashboard({ user, onLogout }) {
     setShowEdit(true);
   };
 
+  const openQRCodeModal = (photo) => {
+    setSelectedPhoto(photo);
+    setShowQRCode(true);
+  };
+
   const getCurrencySymbol = (currency) => {
     return currency === 'USD' ? '$' : '₺';
   };

@@ -43,19 +43,9 @@ export default function Landing({ setUser }) {
       </header>
 
       {/* Hero Section */}
-      <section className="pt-32 pb-20 px-6 relative">
-        {/* Background Image */}
-        <div className="absolute inset-0 z-0 opacity-20">
-          <img 
-            src="https://customer-assets.emergentagent.com/job_photobazaar-7/artifacts/rat7y1vc_anaf.JPG"
-            alt="Photography background"
-            className="w-full h-full object-cover"
-          />
-          <div className="absolute inset-0 bg-gradient-to-b from-white via-transparent to-white"></div>
-        </div>
-
-        <div className="max-w-7xl mx-auto relative z-10">
-          <div className="text-center animate-slide-in-up">
+      <section className="pt-32 pb-20 px-6">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center animate-slide-in-up mb-12">
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-ocean-700 mb-6 leading-tight">
               {t('landing.hero.title1')}
               <span className="block bg-gradient-to-r from-peach-500 to-ocean-500 bg-clip-text text-transparent">
@@ -65,53 +55,70 @@ export default function Landing({ setUser }) {
             <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto mb-12">
               {t('app.description')}
             </p>
+          </div>
 
-            {/* Poetic Foreword */}
-            <div className="max-w-4xl mx-auto mb-12 relative">
-              <div className="bg-gradient-to-br from-peach-50/80 via-white/90 to-ocean-50/80 backdrop-blur-sm rounded-3xl p-8 sm:p-12 shadow-xl border border-white/50">
-                <div className="absolute -top-6 left-1/2 transform -translate-x-1/2">
-                  <div className="bg-gradient-to-r from-ocean-500 to-peach-500 rounded-full p-4 shadow-lg">
-                    <Camera className="w-8 h-8 text-white" />
-                  </div>
-                </div>
-                <div className="mt-4 text-left sm:text-center space-y-4">
-                  {t('app.foreword').split('\n\n').map((paragraph, idx) => (
-                    <p 
-                      key={idx} 
-                      className="text-base sm:text-lg leading-relaxed text-gray-700 font-medium"
-                      style={{ 
-                        fontFamily: "'Inter', sans-serif",
-                        lineHeight: '1.8'
-                      }}
-                    >
-                      {paragraph}
-                    </p>
-                  ))}
-                </div>
-                <div className="mt-6 flex justify-center">
-                  <div className="h-1 w-24 bg-gradient-to-r from-ocean-500 to-peach-500 rounded-full"></div>
-                </div>
+          {/* Featured Hero Image */}
+          <div className="max-w-5xl mx-auto mb-12 animate-fade-in">
+            <div className="relative rounded-3xl overflow-hidden shadow-2xl hover-lift">
+              <img 
+                src="https://customer-assets.emergentagent.com/job_photobazaar-7/artifacts/rat7y1vc_anaf.JPG"
+                alt="Photography inspiration"
+                className="w-full h-auto object-cover"
+                style={{ maxHeight: '600px' }}
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+              <div className="absolute bottom-0 left-0 right-0 p-8 text-white">
+                <p className="text-2xl sm:text-3xl font-bold mb-2">Capture Every Moment</p>
+                <p className="text-base sm:text-lg opacity-90">Share your vision with the world</p>
               </div>
             </div>
+          </div>
 
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <button 
-                className="btn-secondary text-lg px-8 py-4"
-                onClick={() => openAuth('register', 'buyer')}
-                data-testid="buyer-signup-btn"
-              >
-                <ShoppingBag className="inline mr-2" />
-                {t('buttons.startBuying')}
-              </button>
-              <button 
-                className="btn-primary text-lg px-8 py-4"
-                onClick={() => openAuth('register', 'photographer')}
-                data-testid="photographer-signup-btn"
-              >
-                <Camera className="inline mr-2" />
-                {t('buttons.startSelling')}
-              </button>
+          {/* Poetic Foreword */}
+          <div className="max-w-4xl mx-auto mb-12 relative">
+            <div className="bg-gradient-to-br from-peach-50/80 via-white/90 to-ocean-50/80 backdrop-blur-sm rounded-3xl p-8 sm:p-12 shadow-xl border border-white/50">
+              <div className="absolute -top-6 left-1/2 transform -translate-x-1/2">
+                <div className="bg-gradient-to-r from-ocean-500 to-peach-500 rounded-full p-4 shadow-lg">
+                  <Camera className="w-8 h-8 text-white" />
+                </div>
+              </div>
+              <div className="mt-4 text-left sm:text-center space-y-4">
+                {t('app.foreword').split('\n\n').map((paragraph, idx) => (
+                  <p 
+                    key={idx} 
+                    className="text-base sm:text-lg leading-relaxed text-gray-700 font-medium"
+                    style={{ 
+                      fontFamily: "'Inter', sans-serif",
+                      lineHeight: '1.8'
+                    }}
+                  >
+                    {paragraph}
+                  </p>
+                ))}
+              </div>
+              <div className="mt-6 flex justify-center">
+                <div className="h-1 w-24 bg-gradient-to-r from-ocean-500 to-peach-500 rounded-full"></div>
+              </div>
             </div>
+          </div>
+
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <button 
+              className="btn-secondary text-lg px-8 py-4"
+              onClick={() => openAuth('register', 'buyer')}
+              data-testid="buyer-signup-btn"
+            >
+              <ShoppingBag className="inline mr-2" />
+              {t('buttons.startBuying')}
+            </button>
+            <button 
+              className="btn-primary text-lg px-8 py-4"
+              onClick={() => openAuth('register', 'photographer')}
+              data-testid="photographer-signup-btn"
+            >
+              <Camera className="inline mr-2" />
+              {t('buttons.startSelling')}
+            </button>
           </div>
         </div>
       </section>

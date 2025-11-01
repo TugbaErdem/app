@@ -17,6 +17,7 @@ export default function PhotographerDashboard({ user, onLogout }) {
   const [loading, setLoading] = useState(true);
   const [showUpload, setShowUpload] = useState(false);
   const [showEdit, setShowEdit] = useState(false);
+  const [showQRCode, setShowQRCode] = useState(false);
   const [selectedPhoto, setSelectedPhoto] = useState(null);
   const navigate = useNavigate();
 

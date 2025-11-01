@@ -204,33 +204,31 @@ export default function PhotographerDashboard({ user, onLogout }) {
                           {photo.tags.length} tags
                         </div>
                       </div>
-                      <div className="space-y-2">
+                      <div className="flex gap-2">
                         <button 
-                          className="w-full bg-gradient-to-r from-ocean-500 to-peach-500 text-white py-2 rounded-full hover:opacity-90 transition flex items-center justify-center gap-2"
+                          className="flex-1 bg-gradient-to-r from-ocean-500 to-peach-500 text-white py-2 rounded-full hover:opacity-90 transition text-sm flex items-center justify-center gap-1"
                           onClick={() => openQRCodeModal(photo)}
                           data-testid={`qr-btn-${photo.id}`}
                         >
                           <QrCode className="w-4 h-4" />
-                          Create QR Code
+                          QR Code
                         </button>
-                        <div className="flex gap-2">
-                          <button 
-                            className="flex-1 bg-ocean-500 text-white py-2 rounded-full hover:bg-ocean-600 transition text-sm"
-                            onClick={() => openEditModal(photo)}
-                            data-testid={`edit-btn-${photo.id}`}
-                          >
-                            <Edit className="w-4 h-4 inline mr-1" />
-                            Edit
-                          </button>
-                          <button 
-                            className="flex-1 bg-red-500 text-white py-2 rounded-full hover:bg-red-600 transition text-sm"
-                            onClick={() => deletePhoto(photo.id)}
-                            data-testid={`delete-btn-${photo.id}`}
-                          >
-                            <Trash2 className="w-4 h-4 inline mr-1" />
-                            Delete
-                          </button>
-                        </div>
+                        <button 
+                          className="flex-1 bg-ocean-500 text-white py-2 rounded-full hover:bg-ocean-600 transition text-sm flex items-center justify-center gap-1"
+                          onClick={() => openEditModal(photo)}
+                          data-testid={`edit-btn-${photo.id}`}
+                        >
+                          <Edit className="w-4 h-4" />
+                          Edit
+                        </button>
+                        <button 
+                          className="flex-1 bg-red-500 text-white py-2 rounded-full hover:bg-red-600 transition text-sm flex items-center justify-center gap-1"
+                          onClick={() => deletePhoto(photo.id)}
+                          data-testid={`delete-btn-${photo.id}`}
+                        >
+                          <Trash2 className="w-4 h-4" />
+                          Delete
+                        </button>
                       </div>
                     </div>
                   </div>

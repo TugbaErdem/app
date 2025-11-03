@@ -55,6 +55,14 @@
     },
     "footer": "© 2025 PhotoBazaar. Todos los derechos reservados."
   },
+  "about": {
+    "title": "¿Quiénes somos?",
+    "story": "En las multitudes, siempre había un poco menos, siempre un poco más. Incluso entre los sonidos de la gente, podía escuchar su silencio interior. Así que un día, hizo las maletas y partió—no tenía destino, pero su búsqueda era profunda.\n\nAmaba estar en el camino porque el camino era una forma de sanación, sin responder a nadie. Cada parada contenía un aliento diferente, cada pueblo una luz diferente. Se encontraba junto a un lago al amanecer, al pie de una montaña al atardecer. Con su cámara alrededor del cuello, aprendió a fusionarse con el momento en lugar de capturarlo.\n\nCada cuadro contenía un aliento, una paz, una realización. \"Namaste\", decía en silencio cada vez—\"el yo dentro de mí saluda a la vida ante mí\". Ya no ocultaba el pasado ni imaginaba el futuro. Solo existía el momento: un rayo de luz, el viento despeinando su cabello, una paz fluyendo a través del lente.\n\nAl fusionarse con la naturaleza, parecía fusionarse un poco más consigo mismo. Cada fotografía era un testimonio no de aferrarse a la vida, sino de dejarla fluir. Porque a veces, el verdadero problema no era sobrevivir, sino sentir la vida."
+  },
+  "contact": {
+    "email": "Puede contactarnos por correo electrónico",
+    "copyright": "© 2025 shepshak. Todos los derechos reservados."
+  },
   "auth": {
     "welcomeBack": "Bienvenido de Nuevo",
     "createAccount": "Crear Cuenta",

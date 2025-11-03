@@ -205,23 +205,21 @@ export default function Landing({ setUser }) {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 px-6 bg-gradient-to-br from-peach-600 via-orange-500 to-pink-500">
+      <section className="py-20 px-6 bg-gradient-to-br from-ocean-50 to-peach-50">
         <div className="max-w-4xl mx-auto text-center">
-          <div className="bg-white rounded-3xl p-12 shadow-2xl">
-            <h2 className="text-5xl sm:text-6xl font-extrabold bg-gradient-to-r from-ocean-700 to-peach-600 bg-clip-text text-transparent mb-6">
-              {t('landing.cta.title')}
-            </h2>
-            <p className="text-gray-800 text-2xl mb-10 font-semibold">
-              {t('landing.cta.description')}
-            </p>
-            <button 
-              className="bg-gradient-to-r from-ocean-600 to-peach-600 text-white px-12 py-5 rounded-full font-bold text-2xl hover:scale-105 transition shadow-xl hover:shadow-2xl"
-              onClick={() => openAuth('register', 'buyer')}
-              data-testid="cta-get-started-btn"
-            >
-              {t('buttons.getStarted')}
-            </button>
-          </div>
+          <h2 className="text-4xl sm:text-5xl font-bold text-ocean-700 mb-6">
+            {t('landing.cta.title')}
+          </h2>
+          <p className="text-xl text-gray-700 mb-10 max-w-2xl mx-auto">
+            {t('landing.cta.description')}
+          </p>
+          <button 
+            className="btn-primary text-xl px-12 py-4"
+            onClick={() => openAuth('register', 'buyer')}
+            data-testid="cta-get-started-btn"
+          >
+            {t('buttons.getStarted')}
+          </button>
         </div>
       </section>
 

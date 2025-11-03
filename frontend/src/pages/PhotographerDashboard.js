@@ -129,7 +129,7 @@ export default function PhotographerDashboard({ user, onLogout }) {
                   <Camera className="w-6 h-6 text-ocean-600" />
                 </div>
                 <div>
-                  <p className="text-sm text-gray-500">Total Photos</p>
+                  <p className="text-sm text-gray-500">{t('dashboard.photographer.totalPhotos')}</p>
                   <p className="text-3xl font-bold text-ocean-700" data-testid="total-photos">{photos.length}</p>
                 </div>
               </div>

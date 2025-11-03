@@ -192,11 +192,23 @@ export default function Landing({ setUser }) {
         </div>
       </section>
 
+      {/* Who Are We Section */}
+      <section className="py-20 px-6 bg-white">
+        <div className="max-w-4xl mx-auto">
+          <h2 className="text-4xl sm:text-5xl font-bold text-ocean-700 mb-8 text-center">
+            {t('about.title')}
+          </h2>
+          <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed whitespace-pre-line">
+            {t('about.story')}
+          </div>
+        </div>
+      </section>
+
       {/* CTA Section */}
-      <section className="py-20 px-6">
+      <section className="py-20 px-6 bg-gradient-to-r from-ocean-500 to-peach-500">
         <div className="max-w-4xl mx-auto text-center">
-          <div className="bg-gradient-to-r from-ocean-500 to-peach-500 rounded-3xl p-12 shadow-2xl animate-float">
-            <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
+          <div className="animate-fade-in">
+            <h2 className="text-4xl sm:text-5xl font-bold text-white mb-6">
               {t('landing.cta.title')}
             </h2>
             <p className="text-white/90 text-lg mb-8">
@@ -214,9 +226,20 @@ export default function Landing({ setUser }) {
       </section>
 
       {/* Footer */}
-      <footer className="bg-ocean-700 text-white py-8 px-6">
-        <div className="max-w-7xl mx-auto text-center">
-          <p className="text-ocean-100">{t('landing.footer')}</p>
+      <footer className="bg-ocean-700 text-white py-12 px-6">
+        <div className="max-w-7xl mx-auto">
+          <div className="flex flex-col items-center gap-6">
+            <div className="flex items-center gap-3">
+              <Logo className="w-12 h-12" />
+              <span className="text-3xl font-bold tracking-widest" style={{ fontFamily: "'Caveat', cursive" }}>shepshak</span>
+            </div>
+            <div className="text-center space-y-2">
+              <p className="text-ocean-100 text-lg">
+                {t('contact.email')} <a href="mailto:info@shepshak.store" className="text-peach-300 hover:text-peach-200 underline">info@shepshak.store</a>
+              </p>
+              <p className="text-ocean-200 text-sm">{t('contact.copyright')}</p>
+            </div>
+          </div>
         </div>
       </footer>
 

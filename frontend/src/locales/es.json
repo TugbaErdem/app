@@ -1,0 +1,153 @@
+{
+  "app": {
+    "name": "PhotoBazaar",
+    "tagline": "Tu Mercado de Fotografía Impresionante",
+    "description": "Descubre, compra y vende fotos impresionantes. Impulsado por tecnología IA para búsqueda inteligente y etiquetado.",
+    "foreword": "¡Hola viajero, hermosa persona en el camino!\n\nNo olvides fotografiar cada vista, cada detalle que atrape tu mirada y toque tu corazón. Porque lo que tú consideras una toma ordinaria podría ser inspiración para alguien más. Súbela a tu página, comparte tu historia y deja que la belleza llegue a su destinatario a través de ti.\n\nRecuerda, el camino recompensa no solo a quienes caminan, sino también a quienes ven."
+  },
+  "nav": {
+    "signIn": "Iniciar Sesión",
+    "logout": "Cerrar Sesión",
+    "dashboard": "Panel",
+    "gallery": "Galería"
+  },
+  "buttons": {
+    "startBuying": "Empezar a Comprar",
+    "startSelling": "Empezar a Vender",
+    "getStarted": "Comenzar Ahora",
+    "search": "Buscar",
+    "buyNow": "Comprar Ahora",
+    "uploadPhoto": "Subir Foto",
+    "delete": "Eliminar",
+    "download": "Descargar Original",
+    "browseGallery": "Explorar Galería"
+  },
+  "landing": {
+    "hero": {
+      "title1": "Tu Mercado para",
+      "title2": "Fotografía Impresionante"
+    },
+    "photographerGuide": {
+      "title": "Si eres fotógrafo, deberías probar estos métodos:",
+      "step1": "📸 Toma y sube tu foto",
+      "step2": "🏷️ La IA etiquetará automáticamente",
+      "step3": "🔗 Genera un código QR para compartir fácilmente",
+      "step4": "💰 Espera que encuentre su dueño y gana"
+    },
+    "features": {
+      "title": "¿Por qué elegir PhotoBazaar?",
+      "aiTagging": {
+        "title": "Etiquetado con IA",
+        "description": "Cada foto se etiqueta automáticamente usando IA avanzada, haciendo el descubrimiento sin esfuerzo y la búsqueda increíblemente inteligente."
+      },
+      "securePayment": {
+        "title": "Pagos Seguros",
+        "description": "Compra y vende con confianza usando la pasarela de pago iyzico con soporte completo de Lira Turca."
+      },
+      "watermark": {
+        "title": "Contenido Protegido",
+        "description": "Todas las fotos de vista previa tienen marca de agua. Los compradores obtienen archivos originales de alta calidad después de la compra."
+      }
+    },
+    "cta": {
+      "title": "¿Listo para Comenzar tu Viaje?",
+      "description": "Únete a miles de fotógrafos y compradores en nuestro vibrante mercado"
+    },
+    "footer": "© 2025 PhotoBazaar. Todos los derechos reservados."
+  },
+  "auth": {
+    "welcomeBack": "Bienvenido de Nuevo",
+    "createAccount": "Crear Cuenta",
+    "iAmA": "Soy un",
+    "buyer": "Comprador",
+    "photographer": "Fotógrafo",
+    "name": "Nombre",
+    "email": "Correo Electrónico",
+    "password": "Contraseña",
+    "signIn": "Iniciar Sesión",
+    "createAccountBtn": "Crear Cuenta",
+    "pleaseWait": "Por favor espera...",
+    "noAccount": "¿No tienes cuenta? Regístrate",
+    "hasAccount": "¿Ya tienes cuenta? Inicia sesión",
+    "accountCreated": "¡Cuenta creada exitosamente!",
+    "welcomeBackMsg": "¡Bienvenido de nuevo!"
+  },
+  "gallery": {
+    "title": "Descubre Fotos Increíbles",
+    "searchPlaceholder": "Buscar por título, etiquetas o descripción...",
+    "noPhotos": "No se encontraron fotos",
+    "by": "por",
+    "price": "Precio"
+  },
+  "dashboard": {
+    "buyer": {
+      "welcome": "¡Bienvenido de nuevo, {{name}}!",
+      "subtitle": "Administra tu colección de fotos",
+      "totalPurchases": "Total de Compras",
+      "availableDownloads": "Descargas Disponibles",
+      "totalSpent": "Total Gastado",
+      "yourPhotos": "Tus Fotos Compradas",
+      "noPurchases": "Aún no has comprado ninguna foto",
+      "purchasedOn": "Comprado el"
+    },
+    "photographer": {
+      "title": "Estudio del Fotógrafo",
+      "welcome": "¡Bienvenido de nuevo, {{name}}!",
+      "totalPhotos": "Total de Fotos",
+      "totalSales": "Total de Ventas",
+      "totalRevenue": "Ingresos Totales",
+      "myPhotos": "Mis Fotos",
+      "noPhotos": "Aún no has subido ninguna foto",
+      "uploadFirst": "Sube tu Primera Foto",
+      "tags": "etiquetas"
+    }
+  },
+  "upload": {
+    "title": "Subir Foto",
+    "editTitle": "Editar Foto",
+    "editDescription": "Actualizar detalles de la foto",
+    "aiTagging": "La IA generará automáticamente etiquetas para tu foto",
+    "photo": "Foto",
+    "clickUpload": "Haz clic para subir o arrastra y suelta",
+    "fileInfo": "PNG, JPG hasta 10MB",
+    "title2": "Título",
+    "description": "Descripción",
+    "price": "Precio",
+    "currency": "Moneda",
+    "uploadBtn": "Subir Foto",
+    "updateBtn": "Actualizar Foto",
+    "uploading": "Subiendo y Generando Etiquetas IA...",
+    "updating": "Actualizando...",
+    "success": "¡Foto subida exitosamente!"
+  },
+  "payment": {
+    "title": "Completar Compra",
+    "purchasing": "Comprando:",
+    "totalAmount": "Monto Total",
+    "cardholderName": "Nombre del Titular",
+    "cardNumber": "Número de Tarjeta",
+    "month": "Mes",
+    "year": "Año",
+    "cvc": "CVC",
+    "securePayment": "Pago procesado de forma segura vía iyzico (Turquía)",
+    "pay": "Pagar",
+    "processing": "Procesando...",
+    "success": "¡Foto comprada exitosamente!"
+  },
+  "messages": {
+    "authFailed": "Autenticación fallida",
+    "loadPhotosFailed": "Error al cargar las fotos",
+    "searchFailed": "Búsqueda fallida",
+    "uploadFailed": "Subida fallida",
+    "updateSuccess": "¡Foto actualizada exitosamente!",
+    "updateFailed": "Actualización fallida",
+    "selectPhoto": "Por favor selecciona una foto",
+    "deleteFailed": "Error al eliminar la foto",
+    "deleteSuccess": "Foto eliminada exitosamente",
+    "deleteConfirm": "¿Estás seguro de que quieres eliminar esta foto?",
+    "paymentFailed": "Pago fallido",
+    "downloadSuccess": "¡Foto descargada!",
+    "loadDataFailed": "Error al cargar datos",
+    "emailSent": "¡Foto enviada a tu correo!"
+  }
+}

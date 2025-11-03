@@ -99,7 +99,9 @@
       "myPhotos": "Fotoğraflarım",
       "noPhotos": "Henüz hiç fotoğraf yüklemediniz",
       "uploadFirst": "İlk Fotoğrafınızı Yükleyin",
-      "tags": "etiket"
+      "tags": "etiket",
+      "edit": "Düzenle",
+      "qrCode": "QR Kod"
     }
   },
   "upload": {

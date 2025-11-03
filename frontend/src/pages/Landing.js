@@ -205,17 +205,17 @@ export default function Landing({ setUser }) {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 px-6 bg-gradient-to-r from-ocean-500 to-peach-500">
+      <section className="py-20 px-6 bg-gradient-to-br from-ocean-600 via-ocean-500 to-peach-600">
         <div className="max-w-4xl mx-auto text-center">
-          <div className="animate-fade-in">
-            <h2 className="text-4xl sm:text-5xl font-bold text-white mb-6">
+          <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-12 border-2 border-white/20">
+            <h2 className="text-4xl sm:text-5xl font-bold text-white mb-6 drop-shadow-lg">
               {t('landing.cta.title')}
             </h2>
-            <p className="text-white/90 text-lg mb-8">
+            <p className="text-white text-xl mb-8 drop-shadow-md">
               {t('landing.cta.description')}
             </p>
             <button 
-              className="bg-white text-ocean-700 px-8 py-4 rounded-full font-bold text-lg hover:scale-105 transition"
+              className="bg-white text-ocean-700 px-10 py-4 rounded-full font-bold text-xl hover:scale-105 transition shadow-xl"
               onClick={() => openAuth('register', 'buyer')}
               data-testid="cta-get-started-btn"
             >
@@ -226,18 +226,18 @@ export default function Landing({ setUser }) {
       </section>
 
       {/* Footer */}
-      <footer className="bg-ocean-700 text-white py-12 px-6">
+      <footer className="bg-gradient-to-br from-gray-900 via-ocean-900 to-gray-800 text-white py-16 px-6 border-t-4 border-peach-500">
         <div className="max-w-7xl mx-auto">
-          <div className="flex flex-col items-center gap-6">
-            <div className="flex items-center gap-3">
+          <div className="flex flex-col items-center gap-8">
+            <div className="flex items-center gap-4 bg-white/10 backdrop-blur-sm rounded-2xl px-8 py-4">
               <Logo className="w-20 h-20" />
-              <span className="text-3xl font-bold tracking-widest" style={{ fontFamily: "'Caveat', cursive" }}>shepshak</span>
+              <span className="text-4xl font-bold tracking-widest text-white" style={{ fontFamily: "'Caveat', cursive" }}>shepshak</span>
             </div>
-            <div className="text-center space-y-2">
-              <p className="text-ocean-100 text-lg">
-                {t('contact.email')} <a href="mailto:info@shepshak.store" className="text-peach-300 hover:text-peach-200 underline font-semibold">info@shepshak.store</a>
+            <div className="text-center space-y-3 bg-white/5 backdrop-blur-sm rounded-xl px-8 py-6">
+              <p className="text-white text-xl font-medium">
+                {t('contact.email')} <a href="mailto:info@shepshak.store" className="text-peach-400 hover:text-peach-300 underline font-bold">info@shepshak.store</a>
               </p>
-              <p className="text-ocean-200 text-base font-medium">{t('contact.copyright')}</p>
+              <p className="text-gray-300 text-lg font-medium">{t('contact.copyright')}</p>
             </div>
           </div>
         </div>

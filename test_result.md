@@ -105,17 +105,80 @@
 user_problem_statement: "Add Spanish language support to the photography app and verify QR code functionality for direct photo purchases."
 
 backend:
-  - task: "QR code endpoint (if needed)"
-    implemented: false
-    working: "NA"
+  - task: "Backend API health check and accessibility"
+    implemented: true
+    working: true
     file: "backend/server.py"
     stuck_count: 0
-    priority: "low"
+    priority: "high"
     needs_retesting: false
     status_history:
       - working: "NA"
         agent: "main"
         comment: "QR code is frontend-only feature, no backend endpoint needed. QR code generates URL to /purchase/{photoId} route."
+      - working: true
+        agent: "testing"
+        comment: "Backend is running and accessible at https://pixelport-6.preview.emergentagent.com/api. All endpoints responding correctly."
+
+  - task: "User authentication system (registration and login)"
+    implemented: true
+    working: true
+    file: "backend/server.py"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+      - working: true
+        agent: "testing"
+        comment: "Both photographer and buyer registration/login working perfectly. JWT tokens generated correctly. Tested with Spanish names (María González, Carlos Rodríguez)."
+
+  - task: "Photo management system (upload, update, delete)"
+    implemented: true
+    working: true
+    file: "backend/server.py"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+      - working: true
+        agent: "testing"
+        comment: "Photo upload working with Spanish content (title: 'Hermosa Puesta de Sol en Barcelona'). AI tagging generating Spanish tags. Photo update and delete operations successful."
+
+  - task: "Photo retrieval for QR code flow (GET /photos/{photoId})"
+    implemented: true
+    working: true
+    file: "backend/server.py"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+      - working: true
+        agent: "testing"
+        comment: "Single photo endpoint working perfectly for QR code DirectPurchase flow. Returns all required fields (id, title, description, price, currency, photographer_name, watermark_image). Original image properly protected for non-owners."
+
+  - task: "Payment processing system"
+    implemented: true
+    working: true
+    file: "backend/server.py"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+      - working: true
+        agent: "testing"
+        comment: "Payment processing working correctly. Mock payment system functional. Purchase records created successfully. Original image access granted after purchase."
+
+  - task: "Email functionality for photo delivery"
+    implemented: true
+    working: true
+    file: "backend/server.py"
+    stuck_count: 0
+    priority: "medium"
+    needs_retesting: false
+    status_history:
+      - working: true
+        agent: "testing"
+        comment: "Email functionality working (mocked implementation). Purchase records contain original images for email delivery. Logs show email would be sent to buyer after purchase."
 
 frontend:
   - task: "Spanish language support - es.json translation file"

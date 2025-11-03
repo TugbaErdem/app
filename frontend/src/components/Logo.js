@@ -1,4 +1,4 @@
-export default function Logo({ className = "w-12 h-12" }) {
+export default function Logo({ className = "w-16 h-16" }) {
   return (
     <img 
       src="/shepshak-logo.png" 

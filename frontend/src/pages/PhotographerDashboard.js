@@ -107,9 +107,9 @@ export default function PhotographerDashboard({ user, onLogout }) {
           <div className="mb-12 flex justify-between items-center">
             <div>
               <h1 className="text-4xl sm:text-5xl font-bold text-ocean-700 mb-4" data-testid="dashboard-title">
-                Photographer Studio
+                {t('dashboard.photographer.title')}
               </h1>
-              <p className="text-lg text-gray-600">Welcome back, {user.name}!</p>
+              <p className="text-lg text-gray-600">{t('dashboard.photographer.welcome', { name: user.name })}</p>
             </div>
             <button 
               className="btn-primary flex items-center gap-2"
@@ -117,7 +117,7 @@ export default function PhotographerDashboard({ user, onLogout }) {
               data-testid="upload-photo-btn"
             >
               <Upload className="w-5 h-5" />
-              Upload Photo
+              {t('buttons.uploadPhoto')}
             </button>
           </div>
 

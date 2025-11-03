@@ -201,7 +201,7 @@ export default function PhotographerDashboard({ user, onLogout }) {
                           {getCurrencySymbol(photo.currency || 'TRY')}{photo.price}
                         </span>
                         <div className="text-sm text-gray-500">
-                          {photo.tags.length} tags
+                          {photo.tags.length} {t('dashboard.photographer.tags')}
                         </div>
                       </div>
                       <div className="flex gap-2">
@@ -211,7 +211,7 @@ export default function PhotographerDashboard({ user, onLogout }) {
                           data-testid={`qr-btn-${photo.id}`}
                         >
                           <QrCode className="w-4 h-4" />
-                          QR Code
+                          {t('dashboard.photographer.qrCode')}
                         </button>
                         <button 
                           className="flex-1 bg-ocean-500 text-white py-2 rounded-full hover:bg-ocean-600 transition text-sm flex items-center justify-center gap-1"
@@ -219,7 +219,7 @@ export default function PhotographerDashboard({ user, onLogout }) {
                           data-testid={`edit-btn-${photo.id}`}
                         >
                           <Edit className="w-4 h-4" />
-                          Edit
+                          {t('dashboard.photographer.edit')}
                         </button>
                         <button 
                           className="flex-1 bg-red-500 text-white py-2 rounded-full hover:bg-red-600 transition text-sm flex items-center justify-center gap-1"
@@ -227,7 +227,7 @@ export default function PhotographerDashboard({ user, onLogout }) {
                           data-testid={`delete-btn-${photo.id}`}
                         >
                           <Trash2 className="w-4 h-4" />
-                          Delete
+                          {t('buttons.delete')}
                         </button>
                       </div>
                     </div>

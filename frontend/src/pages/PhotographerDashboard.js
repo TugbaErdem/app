@@ -153,7 +153,7 @@ export default function PhotographerDashboard({ user, onLogout }) {
                   <DollarSign className="w-6 h-6 text-ocean-600" />
                 </div>
                 <div>
-                  <p className="text-sm text-gray-500">Total Revenue</p>
+                  <p className="text-sm text-gray-500">{t('dashboard.photographer.totalRevenue')}</p>
                   <p className="text-3xl font-bold text-ocean-700" data-testid="total-revenue">
                     ₺{totalRevenue.toFixed(2)}
                   </p>

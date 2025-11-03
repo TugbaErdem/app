@@ -46,10 +46,10 @@ export default function QRCodeModal({ photo, onClose }) {
         </button>
 
         <h2 className="text-3xl font-bold text-ocean-700 mb-2">
-          QR Code
+          {t('qrcode.title')}
         </h2>
         <p className="text-gray-600 mb-6">
-          Share this QR code for easy purchase
+          {t('qrcode.description')}
         </p>
 
         <div className="bg-gray-50 rounded-2xl p-8 mb-6 flex justify-center">
@@ -63,10 +63,10 @@ export default function QRCodeModal({ photo, onClose }) {
         </div>
 
         <div className="bg-ocean-50 rounded-xl p-4 mb-6">
-          <p className="text-sm font-medium text-ocean-700 mb-2">Photo:</p>
+          <p className="text-sm font-medium text-ocean-700 mb-2">{t('qrcode.photoLabel')}</p>
           <p className="text-gray-700 font-semibold">{photo.title}</p>
           <p className="text-sm text-gray-600 mt-2">
-            Price: {photo.currency === 'USD' ? '$' : '₺'}{photo.price}
+            {t('qrcode.priceLabel')} {photo.currency === 'USD' ? '$' : '₺'}{photo.price}
           </p>
         </div>
 
@@ -76,11 +76,11 @@ export default function QRCodeModal({ photo, onClose }) {
           data-testid="download-qr-btn"
         >
           <Download className="w-5 h-5" />
-          Download QR Code
+          {t('qrcode.downloadBtn')}
         </button>
 
         <p className="text-xs text-center text-gray-500 mt-4">
-          Buyers can scan this code to purchase directly
+          {t('qrcode.scanInfo')}
         </p>
       </div>
     </div>

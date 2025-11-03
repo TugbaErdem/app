@@ -99,7 +99,9 @@
       "myPhotos": "Mis Fotos",
       "noPhotos": "Aún no has subido ninguna foto",
       "uploadFirst": "Sube tu Primera Foto",
-      "tags": "etiquetas"
+      "tags": "etiquetas",
+      "edit": "Editar",
+      "qrCode": "Código QR"
     }
   },
   "upload": {

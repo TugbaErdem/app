@@ -164,21 +164,21 @@ export default function PhotographerDashboard({ user, onLogout }) {
 
           {/* My Photos */}
           <div className="bg-white rounded-3xl p-8 shadow-lg">
-            <h2 className="text-3xl font-bold text-ocean-700 mb-6">My Photos</h2>
+            <h2 className="text-3xl font-bold text-ocean-700 mb-6">{t('dashboard.photographer.myPhotos')}</h2>
             {loading ? (
               <div className="flex justify-center py-12">
                 <div className="animate-spin rounded-full h-12 w-12 border-t-4 border-ocean-500"></div>
               </div>
             ) : photos.length === 0 ? (
               <div className="text-center py-12" data-testid="no-photos-message">
-                <p className="text-xl text-gray-500 mb-6">You haven't uploaded any photos yet</p>
+                <p className="text-xl text-gray-500 mb-6">{t('dashboard.photographer.noPhotos')}</p>
                 <button 
                   className="btn-primary"
                   onClick={() => setShowUpload(true)}
                   data-testid="upload-first-photo-btn"
                 >
                   <Upload className="w-5 h-5 inline mr-2" />
-                  Upload Your First Photo
+                  {t('dashboard.photographer.uploadFirst')}
                 </button>
               </div>
             ) : (

@@ -99,7 +99,9 @@
       "myPhotos": "My Photos",
       "noPhotos": "You haven't uploaded any photos yet",
       "uploadFirst": "Upload Your First Photo",
-      "tags": "tags"
+      "tags": "tags",
+      "edit": "Edit",
+      "qrCode": "QR Code"
     }
   },
   "upload": {

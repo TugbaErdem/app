@@ -55,6 +55,14 @@
     },
     "footer": "© 2025 PhotoBazaar. All rights reserved."
   },
+  "about": {
+    "title": "Who Are We?",
+    "story": "In crowds, there was always a little less, always a little more. Even among the sounds of people, he could hear his inner silence. So one day, he packed his bags and set off—he had no destination, but his search was profound.\n\nHe loved being on the road because the road was a form of healing, answerable to no one. Every stop held a different breath, every village a different light. He found himself by a lake at sunrise, at the foot of a mountain at dusk. With his camera around his neck, he learned to become one with the moment rather than capture it.\n\nEvery frame held a breath, a peace, a realization. \"Namaste,\" he would say quietly each time—\"the me within me greets the life before me.\" He no longer concealed the past or imagined the future. There was only the moment: a ray of light, the wind tousling his hair, a peace flowing through the lens.\n\nAs he merged with nature, he seemed to merge a little more with himself. Each photograph was a testament not to clinging to life, but to letting it flow. Because sometimes, the real issue wasn't survival, but to feeling life."
+  },
+  "contact": {
+    "email": "You can reach us by emailing",
+    "copyright": "© 2025 shepshak. All rights reserved."
+  },
   "auth": {
     "welcomeBack": "Welcome Back",
     "createAccount": "Create Account",

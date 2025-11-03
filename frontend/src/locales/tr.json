@@ -55,6 +55,14 @@
     },
     "footer": "© 2025 PhotoBazaar. Tüm hakları saklıdır."
   },
+  "about": {
+    "title": "Biz Kimiz?",
+    "story": "Kalabalıklarda hep biraz eksik, hep biraz fazlaydı. İnsanların seslerinin arasında bile kendi iç sessizliğini duyabiliyordu. Bu yüzden bir gün çantasını topladı ve yola koyuldu—gideceği bir yer yoktu ama arayışı derinlerdendi.\n\nYolda olmayı seviyordu çünkü yol, kimseye hesap vermeden iyileşmenin bir şekliydi. Her durak farklı bir nefes, her köy farklı bir ışık barındırıyordu. Kendini gün doğumunda bir gölün başında, gün batımında bir dağın eteğinde buluyordu. Boynundaki kamerasıyla anı yakalamaktan çok, onunla bir olmayı öğrendi.\n\nHer kare bir nefes, bir huzur, bir farkındalıktı. Her seferinde sessizce \"Namaste\" derdi—\"içimdeki ben, karşımdaki hayata selam veriyor.\" Artık geçmişi gizlemiyor, geleceği hayal etmiyordu. Sadece an vardı: bir ışık huzmesi, saçlarını dağıtan rüzgâr, mercekten süzülen bir huzur.\n\nDoğayla birleştikçe, kendisiyle de biraz daha birleşiyor gibiydi. Her fotoğraf, hayata tutunmamaya, onu akıtmaya dair bir şahadetti. Çünkü bazen asıl mesele hayatta kalmak değil, hissetmekti."
+  },
+  "contact": {
+    "email": "Bize e-posta ile ulaşabilirsiniz",
+    "copyright": "© 2025 shepshak. Tüm hakları saklıdır."
+  },
   "auth": {
     "welcomeBack": "Tekrar Hoş Geldiniz",
     "createAccount": "Hesap Oluştur",

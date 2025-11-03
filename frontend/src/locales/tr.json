@@ -149,5 +149,13 @@
     "downloadSuccess": "Fotoğraf indirildi!",
     "loadDataFailed": "Veri yüklenemedi",
     "emailSent": "Fotoğraf e-postanıza gönderildi!"
+  },
+  "qrcode": {
+    "title": "QR Kod",
+    "description": "Kolay satın alma için bu QR kodunu paylaşın",
+    "photoLabel": "Fotoğraf:",
+    "priceLabel": "Fiyat:",
+    "downloadBtn": "QR Kodunu İndir",
+    "scanInfo": "Alıcılar bu kodu tarayarak doğrudan satın alabilir"
   }
 }

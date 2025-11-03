@@ -149,5 +149,13 @@
     "downloadSuccess": "Photo downloaded!",
     "loadDataFailed": "Failed to load data",
     "emailSent": "Photo sent to your email!"
+  },
+  "qrcode": {
+    "title": "QR Code",
+    "description": "Share this QR code for easy purchase",
+    "photoLabel": "Photo:",
+    "priceLabel": "Price:",
+    "downloadBtn": "Download QR Code",
+    "scanInfo": "Buyers can scan this code to purchase directly"
   }
 }

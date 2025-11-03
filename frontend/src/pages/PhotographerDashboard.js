@@ -87,7 +87,7 @@ export default function PhotographerDashboard({ user, onLogout }) {
               onClick={() => navigate('/gallery')}
               data-testid="gallery-btn"
             >
-              Gallery
+              {t('nav.gallery')}
             </button>
             <button 
               className="px-6 py-2 rounded-full bg-gray-200 text-gray-700 hover:bg-gray-300 transition"
@@ -95,7 +95,7 @@ export default function PhotographerDashboard({ user, onLogout }) {
               data-testid="logout-btn"
             >
               <LogOut className="w-4 h-4 inline mr-2" />
-              Logout
+              {t('nav.logout')}
             </button>
           </div>
         </div>

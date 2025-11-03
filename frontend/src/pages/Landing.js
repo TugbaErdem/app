@@ -230,14 +230,14 @@ export default function Landing({ setUser }) {
         <div className="max-w-7xl mx-auto">
           <div className="flex flex-col items-center gap-6">
             <div className="flex items-center gap-3">
-              <Logo className="w-12 h-12" />
+              <Logo className="w-20 h-20" />
               <span className="text-3xl font-bold tracking-widest" style={{ fontFamily: "'Caveat', cursive" }}>shepshak</span>
             </div>
             <div className="text-center space-y-2">
               <p className="text-ocean-100 text-lg">
-                {t('contact.email')} <a href="mailto:info@shepshak.store" className="text-peach-300 hover:text-peach-200 underline">info@shepshak.store</a>
+                {t('contact.email')} <a href="mailto:info@shepshak.store" className="text-peach-300 hover:text-peach-200 underline font-semibold">info@shepshak.store</a>
               </p>
-              <p className="text-ocean-200 text-sm">{t('contact.copyright')}</p>
+              <p className="text-ocean-200 text-base font-medium">{t('contact.copyright')}</p>
             </div>
           </div>
         </div>
